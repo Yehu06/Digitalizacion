@@ -1,0 +1,1086 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reformas y construcción en Badajoz | Cotacero Multiservicios</title>
+<meta name="description" content="Cotacero Multiservicios SL: reformas y construcción en Badajoz. Tejados, fachadas, cocinas, baños, suelos, fontanería, electricidad y obra nueva. Llama al 607 754 293.">
+<meta name="theme-color" content="#E2D2B5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --arena:#E2D2B5; --arena-osc:#D3BF9C; --cal:#F8F6F1; --teja:#A94B2A; --teja-cl:#B9603D;
+  --mortero:#8A8177; --mortero-cl:#BDB3A6; --pizarra:#2E2925; --pizarra-2:#5A4F46;
+  --azulete:#1C50BF; --azulete-tinte:#DCE4F5; --ocre:#C89B3C; --linea:#DCD2C2;
+  --f-main:"Anybody","Archivo Narrow","Arial Narrow",system-ui,sans-serif;
+  --f-hand:"Caveat","Segoe Print","Bradley Hand",cursive;
+  --header-h:60px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--header-h) + 8px)}
+body{margin:0;background:var(--arena);color:var(--pizarra);font-family:var(--f-main);font-stretch:96%;font-size:1rem;line-height:1.5;-webkit-tap-highlight-color:transparent;padding-bottom:78px}
+a{color:var(--azulete)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--azulete);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- cabecera ---------- */
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:.75rem;height:var(--header-h);padding:0 clamp(1rem,4vw,2.5rem);background:var(--arena);border-bottom:2px solid var(--pizarra)}
+.logo{display:flex;align-items:center;gap:.55rem;color:var(--pizarra);text-decoration:none;min-width:0}
+.logo svg{width:28px;height:23px;flex:none;color:var(--azulete)}
+.logo b{font-weight:850;font-stretch:128%;font-size:1.3rem;letter-spacing:-.01em;line-height:1}
+.logo span{font-family:var(--f-hand);font-size:1.2rem;color:var(--pizarra-2);line-height:1;transform:translateY(2px)}
+.top-act{display:flex;gap:.5rem;align-items:center}
+.tel{display:inline-flex;align-items:center;gap:.4rem;font-weight:750;font-stretch:88%;color:var(--pizarra);text-decoration:none;padding:.45rem .7rem;border:2px solid var(--pizarra);border-radius:6px;white-space:nowrap}
+.tel svg{width:18px;height:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-weight:750;font-stretch:95%;background:var(--azulete);color:#fff;border:2px solid var(--azulete);border-radius:6px;padding:.7rem 1rem;cursor:pointer;text-decoration:none;line-height:1.2}
+.btn:hover{background:#1745A6;border-color:#1745A6}
+.btn-sec{background:transparent;color:var(--pizarra);border-color:var(--pizarra)}
+.btn-sec:hover{background:var(--pizarra);color:var(--cal);border-color:var(--pizarra)}
+.cnt:empty{display:none}
+.cnt{min-width:1.45em;height:1.45em;padding:0 .3em;border-radius:99px;background:#fff;color:var(--azulete);font-size:.8rem;display:inline-grid;place-items:center;font-weight:800}
+.btn-head{display:none}
+@media (max-width:420px){.logo span{display:none}}
+
+/* ---------- experiencia ---------- */
+.exp{padding:1.1rem clamp(1rem,4vw,2.5rem) 1.5rem;display:grid;row-gap:.9rem;grid-template-columns:minmax(0,1fr);grid-template-areas:"h1" "side" "stage"}
+.exp h1{grid-area:h1;margin:0;font-weight:850;font-stretch:62%;font-size:clamp(2.6rem,10.4vw,5.2rem);line-height:.9;letter-spacing:-.005em;text-wrap:balance;max-width:14ch}
+.side{grid-area:side}
+.lede{margin:0 0 1rem;max-width:52ch;font-size:1.05rem}
+.modes-q{font-family:var(--f-hand);font-size:1.35rem;line-height:1;margin:0 0 .35rem;color:var(--pizarra-2)}
+.modes{display:flex;gap:.4rem}
+.mode{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.6rem .5rem;border:2px solid var(--pizarra);border-radius:6px;background:transparent;font-weight:700;font-stretch:90%;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.mode svg{width:22px;height:22px;flex:none}
+@media (max-width:520px){.mode{flex-direction:column;gap:.15rem;padding:.45rem .25rem;font-size:.92rem;line-height:1.1}}
+.mode[aria-pressed="true"]{background:var(--azulete);border-color:var(--azulete);color:#fff}
+.mode:not([aria-pressed="true"]):hover{background:var(--cal)}
+
+.stage-wrap{grid-area:stage;min-width:0}
+.stage{position:relative;width:100%;aspect-ratio:800/490;margin-inline:auto;perspective:1600px;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.stage>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#house{z-index:1}
+#facade{z-index:2;pointer-events:none;transform-origin:20% 50%;transition:transform .8s cubic-bezier(.5,0,.2,1),opacity .3s,visibility 0s}
+#facade.open{transform:rotateY(-80deg);opacity:0;visibility:hidden;transition:transform .95s cubic-bezier(.6,.05,.3,1),opacity .45s .5s,visibility 0s .95s}
+#fx{z-index:3;pointer-events:none}
+.fa-hits>*{pointer-events:auto;cursor:pointer;fill:transparent}
+#house .hit{fill:transparent;cursor:pointer}
+.stage-btn{position:absolute;z-index:4;top:.5rem;right:.5rem;padding:.4rem .65rem;border:2px solid var(--pizarra);border-radius:6px;background:var(--cal);font-weight:700;font-stretch:88%;font-size:.88rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+.stage.ready .stage-btn{opacity:1;pointer-events:auto}
+.hint{position:absolute;z-index:4;left:.5rem;top:.55rem;transform:translateY(-6px);margin:0;padding:.15rem .8rem .25rem;background:var(--pizarra);color:var(--cal);border-radius:99px;font-family:var(--f-hand);font-size:1.3rem;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .4s,transform .4s}
+.hint.show{opacity:1;transform:none}
+@media (max-width:520px){.hint{font-size:1.1rem;padding:.1rem .6rem .2rem}.stage-btn{font-size:.8rem;padding:.3rem .5rem}}
+
+/* capas del dibujo */
+.m-shop{display:none}
+.stage[data-mode="local"] .m-shop{display:inline}
+.stage[data-mode="local"] .m-home{display:none}
+.only-casa{transition:opacity .45s}
+.stage:not([data-mode="casa"]) .only-casa{opacity:0;pointer-events:none}
+.blk{opacity:0;pointer-events:none;transition:opacity .45s}
+.stage:not([data-mode="casa"]) .blk{opacity:1}
+.t-local{display:none}
+.stage[data-mode="local"] .t-local{display:inline}
+.stage[data-mode="local"] .t-piso{display:none}
+.fa-piso,.fa-local{display:none}
+.stage[data-mode="piso"] .fa-casa,.stage[data-mode="local"] .fa-casa{display:none}
+.stage[data-mode="piso"] .fa-piso,.stage[data-mode="local"] .fa-local{display:inline}
+.blk-lbl{font-family:var(--f-hand);font-size:24px;font-weight:700;fill:#76664F}
+.cota-t{font-family:var(--f-main);font-stretch:75%;font-weight:650;font-size:13px;fill:var(--pizarra-2)}
+.cota-main{font-family:var(--f-main);font-stretch:80%;font-weight:850;font-size:19px;fill:var(--azulete)}
+#int-new{transition:opacity .4s}
+.stage.xray #int-new{opacity:.26}
+#xr{opacity:0;transition:opacity .3s;pointer-events:none}
+.stage.xray #xr{opacity:1}
+#xr path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.stage.xray #xr path{stroke-dashoffset:0;transition:stroke-dashoffset 1.5s cubic-bezier(.4,0,.2,1)}
+.p-cold{stroke:var(--azulete);stroke-width:3}
+.p-hot{stroke:var(--teja);stroke-width:3}
+.p-elec{stroke:#B8892A;stroke-width:2}
+.p-drain{stroke:#6E665D;stroke-width:5}
+#spot{opacity:0;transition:opacity .35s;pointer-events:none}
+#spot.on{opacity:.74}
+.sel{fill:none;stroke:var(--azulete);stroke-width:3;stroke-linejoin:round;opacity:0}
+.sel.on{opacity:1}
+.hov{fill:none;stroke:var(--azulete);stroke-width:2;stroke-dasharray:6 5;opacity:0;transition:opacity .2s}
+.hov.on{opacity:.65}
+.mk{cursor:pointer;pointer-events:auto;opacity:0;transition:opacity .4s}
+.stage.ready .mk{opacity:1}
+.stage.ready .mk.off,.stage.closed .mk.in{opacity:0;pointer-events:none}
+.mk-t{fill:var(--azulete);stroke:#FBFAF7;stroke-width:1.5}
+.mk.hov .mk-t{fill:var(--pizarra)}
+.mk-l{font-family:var(--f-hand);font-size:22px;font-weight:700;fill:var(--pizarra);paint-order:stroke;stroke:#F8F6F1;stroke-width:4.5px;stroke-linejoin:round}
+.tk{fill:none;stroke:var(--pizarra);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.stage.closed .tk.in{opacity:0}
+.tk-bg{fill:#F8F6F1}
+@media (max-width:760px){.mk-l{display:none}}
+
+/* chips */
+.chips{display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:none;padding:.8rem .1rem .3rem;margin:0;list-style:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:.4rem;font-weight:650;font-stretch:88%;font-size:.95rem;padding:.42rem .7rem;border:1.5px solid var(--pizarra);border-radius:4px;background:transparent;cursor:pointer;white-space:nowrap}
+.chip:hover{background:var(--cal)}
+.chip[aria-pressed="true"]{background:var(--azulete);border-color:var(--azulete);color:#fff}
+.chip .n{min-width:1.35em;height:1.35em;border-radius:99px;background:var(--pizarra);color:var(--arena);font-size:.75rem;display:inline-grid;place-items:center;font-weight:800}
+.chip[aria-pressed="true"] .n{background:#fff;color:var(--azulete)}
+.chip .n:empty{display:none}
+
+/* panel */
+.panel{grid-area:panel;background:var(--cal);border:2px solid var(--pizarra);border-radius:10px}
+.grab{display:none}
+.panel-body{padding:1.15rem 1.25rem 1.4rem}
+.pi-t,.pz-title{margin:0;font-weight:850;font-stretch:118%;font-size:clamp(1.6rem,5vw,2rem);line-height:1}
+.pi-steps{list-style:none;counter-reset:p;margin:1rem 0;padding:0;display:grid;gap:.7rem}
+.pi-steps li{counter-increment:p;display:grid;grid-template-columns:2.2rem 1fr;align-items:baseline}
+.pi-steps li::before{content:counter(p);font-weight:900;font-stretch:60%;font-size:1.9rem;line-height:1;color:var(--azulete)}
+.pi-mode{margin:0 0 1rem;padding:.75rem .9rem;background:var(--arena);border-radius:6px;font-size:.98rem}
+.pi-empty{margin:0;color:var(--pizarra-2)}
+.pi-obra p{margin:0 0 .7rem}
+.pz-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.pz-title:focus{outline:none}
+.pz-close{flex:none;border:0;background:none;padding:.3rem 0;font-weight:700;font-stretch:90%;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.pz-note{font-family:var(--f-hand);font-size:1.45rem;line-height:1.12;color:var(--pizarra-2);margin:.55rem 0 .35rem;transform:rotate(-1.2deg);transform-origin:left center}
+.pz-desc{margin:.35rem 0 .9rem;max-width:60ch}
+.ba{position:relative;border:2px solid var(--pizarra);border-radius:8px;overflow:hidden;background:#fff;touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none}
+.ba svg{display:block;width:100%;height:auto}
+.ba-line{position:absolute;top:0;bottom:0;left:50%;width:0;border-left:3px solid #fff;filter:drop-shadow(0 0 1px rgba(46,41,37,.6))}
+.ba-knob{position:absolute;top:50%;left:0;width:40px;height:40px;margin:-20px 0 0 -21.5px;border-radius:50%;background:var(--azulete);border:3px solid #fff;display:grid;place-items:center;cursor:grab}
+.ba-knob svg{width:20px;height:20px}
+.ba-tag{position:absolute;top:.3rem;font-family:var(--f-hand);font-weight:700;font-size:1.3rem;line-height:1.1;padding:0 .45rem .1rem;background:rgba(248,246,241,.9);border-radius:4px;pointer-events:none}
+.ba-a{left:.35rem}.ba-d{right:.35rem}
+.ba-cap{font-size:.86rem;color:var(--pizarra-2);margin:.35rem 0 0}
+.legend{list-style:none;margin:.2rem 0 .6rem;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.35rem .8rem;font-size:.92rem}
+.legend li{display:flex;align-items:center;gap:.5rem}
+.legend i{display:inline-block;width:22px;height:0;border-top:4px solid}
+.svc{border:0;padding:0;margin:1.1rem 0 0;min-width:0}
+.svc legend{padding:0;font-weight:800;font-stretch:105%;font-size:1.1rem}
+.svc-hint{margin:.1rem 0 .4rem;font-size:.9rem;color:var(--pizarra-2)}
+.svc-item{position:relative;display:grid;grid-template-columns:30px 1fr;gap:.6rem;align-items:center;padding:.6rem .2rem;border-top:1px solid var(--linea);cursor:pointer}
+.svc-item:last-child{border-bottom:1px solid var(--linea)}
+.svc-item input{position:absolute;opacity:0;width:1px;height:1px}
+.box{width:24px;height:24px;border:2px solid var(--pizarra);border-radius:4px;background:#fff;position:relative}
+.box svg{position:absolute;left:-2px;top:-9px;width:30px;height:30px;overflow:visible}
+.box path{fill:none;stroke:var(--azulete);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:34;stroke-dashoffset:34;transition:stroke-dashoffset .3s cubic-bezier(.5,0,.3,1)}
+.svc-item input:checked+.box path{stroke-dashoffset:0}
+.svc-item input:checked~.txt{font-weight:700}
+.svc-item input:focus-visible+.box{outline:3px solid var(--azulete);outline-offset:2px}
+.pz-foot{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-top:1.1rem}
+.pz-foot p{margin:0;font-size:.95rem;color:var(--pizarra-2)}
+.pz-nav{display:flex;justify-content:space-between;gap:.5rem;margin-top:1.1rem;padding-top:.9rem;border-top:2px solid var(--pizarra)}
+.pz-nav button{border:0;background:none;padding:.3rem 0;cursor:pointer;font-weight:650;font-stretch:90%;text-align:left}
+.pz-nav button:last-child{text-align:right}
+.pz-nav small{display:block;font-weight:500;color:var(--pizarra-2);font-size:.78rem}
+
+@media (max-width:999px){
+  .panel{position:fixed;left:0;right:0;bottom:0;z-index:40;border-radius:16px 16px 0 0;border-bottom:0;max-height:var(--sheet-max,62svh);overflow:auto;overscroll-behavior:contain;transform:translateY(calc(100% + 24px));visibility:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s;box-shadow:0 -12px 32px rgba(46,41,37,.2)}
+  .panel.open{transform:none;visibility:visible;transition:transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+  .grab{display:block;position:sticky;top:0;z-index:2;height:26px;background:var(--cal);cursor:grab;touch-action:none;border:0;width:100%;padding:0}
+  .grab::after{content:"";position:absolute;left:50%;top:10px;width:46px;height:5px;margin-left:-23px;border-radius:9px;background:var(--mortero-cl)}
+  .panel-body{padding-top:.2rem}
+}
+@media (min-width:1000px){
+  body{padding-bottom:0}
+  .btn-head{display:inline-flex}
+  .exp{grid-template-columns:minmax(0,1fr) minmax(340px,410px);column-gap:2.5rem;row-gap:1.2rem;grid-template-areas:"h1 side" "stage panel";align-items:end;padding-top:1.6rem}
+  .side{padding-bottom:.3rem}
+  .stage-wrap{align-self:start}
+  .stage{max-width:calc((100svh - var(--header-h) - 70px) * 1.633)}
+  .exp h1{font-size:clamp(2.8rem,4.8vw,4.6rem);max-width:17ch}
+  .panel{align-self:start;position:sticky;top:calc(var(--header-h) + 16px);max-height:calc(100svh - var(--header-h) - 32px);overflow:auto}
+  .chips{flex-wrap:wrap;overflow:visible;justify-content:center}
+}
+
+/* ---------- proceso ---------- */
+.proceso{background:var(--cal);border-top:2px solid var(--pizarra);border-bottom:2px solid var(--pizarra);padding:3.5rem clamp(1rem,4vw,2.5rem) 4rem}
+.proceso-in{max-width:760px;margin:0 auto;position:relative}
+.proceso h2{font-weight:850;font-stretch:62%;font-size:clamp(2.3rem,8vw,3.8rem);line-height:.92;margin:0 0 2.4rem}
+.plomo{position:absolute;left:19px;top:0;width:2px;bottom:0;pointer-events:none}
+.plomo-line{position:absolute;left:0;top:0;width:2px;height:0;background:var(--azulete)}
+.plomo-bob{position:absolute;left:-10px;top:0;width:22px;height:34px;transform:translateY(0)}
+.pasos{list-style:none;margin:0;padding:0 0 0 64px;display:grid;gap:2.6rem}
+.paso{position:relative}
+.paso-n{position:absolute;left:-64px;top:-.15rem;width:40px;height:40px;border:2px solid var(--mortero-cl);border-radius:50%;display:grid;place-items:center;font-weight:850;font-stretch:70%;font-size:1.3rem;color:var(--mortero);background:var(--cal);transition:background .3s,color .3s,border-color .3s}
+.paso.on .paso-n{border-color:var(--azulete);background:var(--azulete);color:#fff}
+.paso h3{margin:0 0 .3rem;font-weight:800;font-stretch:108%;font-size:1.35rem;line-height:1.15}
+.paso p{margin:0;max-width:54ch;color:var(--pizarra-2)}
+
+/* ---------- cartel de obra ---------- */
+.cartel-wrap{padding:3.5rem clamp(1rem,4vw,2.5rem) 0;display:flex;flex-direction:column;align-items:center}
+.cartel-q{font-family:var(--f-hand);font-size:1.6rem;margin:0 0 .8rem;text-align:center;max-width:30ch;line-height:1.1}
+.cartel{width:min(100%,580px);background:var(--cal);border:3px solid var(--pizarra);border-radius:3px;position:relative;z-index:1}
+.cartel-head{display:flex;align-items:center;gap:.7rem;background:var(--azulete);color:#fff;padding:.95rem 1.15rem;font-weight:850;font-stretch:118%;font-size:clamp(1.15rem,4.6vw,1.55rem);line-height:1.05}
+.cartel-head svg{width:30px;height:25px;flex:none}
+.cartel dl{margin:0;padding:.3rem 1.15rem 1rem}
+.cartel dl div{display:grid;grid-template-columns:6.6rem 1fr;gap:.75rem;padding:.65rem 0;border-bottom:1px solid var(--linea)}
+.cartel dl div:last-child{border-bottom:0}
+.cartel dt{color:var(--mortero);font-weight:600;font-stretch:88%}
+.cartel dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.postes{width:min(100%,580px);height:64px;position:relative}
+.postes::before,.postes::after{content:"";position:absolute;top:0;bottom:0;width:12px;background:var(--mortero)}
+.postes::before{left:16%}.postes::after{right:16%}
+.suelo{width:min(100%,860px);height:60px;border-top:2px solid var(--pizarra);position:relative;background:repeating-linear-gradient(135deg,transparent 0 7px,rgba(46,41,37,.08) 7px 9px)}
+.suelo svg{position:absolute;left:0;top:-30px;width:120px;height:30px}
+.legal{font-size:.86rem;color:var(--pizarra-2);text-align:center;max-width:62ch;margin:1.2rem auto 2rem;padding:0 1rem}
+
+/* ---------- barra y diálogo ---------- */
+.obra-bar{position:fixed;left:0;right:0;bottom:0;z-index:35;display:flex;gap:.5rem;padding:.6rem clamp(.75rem,4vw,1.5rem) calc(.6rem + env(safe-area-inset-bottom,0px));background:var(--arena);border-top:2px solid var(--pizarra)}
+.obra-bar .btn{flex:1;white-space:nowrap;padding:.7rem .6rem}
+.obra-bar .btn-sec{flex:0 0 auto;padding:.7rem 1.1rem}
+@media (min-width:1000px){.obra-bar{display:none}}
+dialog.obra{border:2px solid var(--pizarra);border-radius:12px;padding:0;width:min(560px,calc(100% - 1.25rem));max-height:calc(100svh - 1.5rem);background:var(--cal);color:var(--pizarra)}
+dialog.obra::backdrop{background:rgba(46,41,37,.5)}
+.obra-in{padding:1.2rem 1.25rem 1.4rem}
+.obra-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.obra-top h2{margin:0;font-weight:850;font-stretch:118%;font-size:1.8rem;line-height:1}
+.obra-mode{margin:.3rem 0 .8rem;font-family:var(--f-hand);font-size:1.35rem;color:var(--pizarra-2)}
+.obra-list{list-style:none;margin:0 0 .5rem;padding:0;border-top:2px solid var(--pizarra)}
+.obra-list>li{padding:.6rem 0;border-bottom:1px solid var(--linea)}
+.obra-list b{font-weight:800}
+.obra-list ul{list-style:none;margin:.25rem 0 0;padding:0}
+.obra-list ul li{display:flex;justify-content:space-between;gap:.75rem;align-items:center;padding:.15rem 0}
+.obra-list .rm{border:0;background:none;color:var(--teja);font-weight:650;font-size:.88rem;text-decoration:underline;cursor:pointer;flex:none}
+.obra-empty{margin:0 0 .5rem;color:var(--pizarra-2)}
+.f{display:grid;gap:.3rem;margin-top:.85rem;font-weight:650;font-stretch:95%}
+.f input,.f textarea{font:inherit;font-stretch:100%;font-weight:450;padding:.68rem .75rem;border:2px solid var(--pizarra);border-radius:6px;background:#fff;color:var(--pizarra);width:100%}
+.f textarea{resize:vertical;min-height:4.5rem}
+.err{color:#9C2F17;font-weight:650;margin:.75rem 0 0;min-height:1.2em}
+.err:empty{margin:0;min-height:0}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:1rem}
+.small{font-size:.86rem;color:var(--pizarra-2);margin:.8rem 0 0}
+.sent{margin:1rem 0 0;padding:.8rem .9rem;background:var(--azulete-tinte);border-radius:6px;font-weight:600}
+@media (max-width:420px){.acts{grid-template-columns:1fr}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:0s!important;transition-delay:0s!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#casa" aria-label="Cotacero Multiservicios, inicio">
+    <svg viewBox="0 0 28 23" aria-hidden="true"><path d="M2 2h24L14 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M14 2h12L14 20z" fill="currentColor"/><path d="M0 21.8h28" stroke="#2E2925" stroke-width="2"/></svg>
+    <b>Cotacero</b><span>multiservicios</span>
+  </a>
+  <div class="top-act">
+    <button type="button" class="btn btn-head" data-open-obra>Pedir presupuesto <span class="cnt"></span></button>
+    <a class="tel" href="tel:+34607754293"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>607 754 293</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="exp" id="casa" aria-labelledby="titulo">
+    <h1 id="titulo">Reformas en Badajoz, del tejado a los cimientos</h1>
+    <div class="side">
+      <p class="lede">Toca cualquier parte de la casa para ver qué podemos hacer en ella. Marca lo que te interese y te preparamos el presupuesto.</p>
+      <p class="modes-q" id="modes-q">¿Qué quieres reformar?</p>
+      <div class="modes" role="group" aria-labelledby="modes-q">
+        <button type="button" class="mode" data-mode="casa" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>Una casa</button>
+        <button type="button" class="mode" data-mode="piso" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg>Un piso</button>
+        <button type="button" class="mode" data-mode="local" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-2-5H5z"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/></svg>Un local</button>
+      </div>
+    </div>
+
+    <div class="stage-wrap">
+      <p class="sr-only">Dibujo interactivo de una casa por dentro. Puedes elegir cada zona con los botones que hay debajo del dibujo.</p>
+      <div class="stage closed" id="stage" data-mode="casa">
+        <svg id="house" viewBox="0 86 800 490" aria-hidden="true"></svg>
+        <svg id="facade" viewBox="0 86 800 490" aria-hidden="true"></svg>
+        <svg id="fx" viewBox="0 86 800 490" aria-hidden="true"></svg>
+        <button type="button" class="stage-btn" id="facadeBtn">Ver la fachada</button>
+        <p class="hint" id="hint" aria-hidden="true">Toca cualquier parte de la casa</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Zonas de la casa"></div>
+    </div>
+
+    <aside class="panel" id="panel" aria-label="Detalle de la zona">
+      <button type="button" class="grab" id="grab" aria-label="Cerrar detalle"></button>
+      <div class="panel-body" id="panelBody" aria-live="polite"></div>
+    </aside>
+  </section>
+
+  <section class="proceso" id="proceso" aria-labelledby="proceso-t">
+    <div class="proceso-in">
+      <h2 id="proceso-t">Cómo trabajamos</h2>
+      <div class="plomo" id="plomo" aria-hidden="true">
+        <div class="plomo-line" id="plomoLine"></div>
+        <svg class="plomo-bob" id="plomoBob" viewBox="0 0 22 34"><path d="M11 0v6" stroke="#1C50BF" stroke-width="2"/><path d="M5 6h12v6L11 33 5 12z" fill="#A94B2A"/><path d="M5 12h12" stroke="#7E3418" stroke-width="1.5"/></svg>
+      </div>
+      <ol class="pasos" id="pasos">
+        <li class="paso"><span class="paso-n">1</span><h3>Nos cuentas qué quieres hacer</h3><p>Por teléfono, por WhatsApp o marcando zonas en la casa de arriba. Con una idea aproximada basta.</p></li>
+        <li class="paso"><span class="paso-n">2</span><h3>Vamos a verlo</h3><p>Pasamos por la obra, medimos y te decimos qué hace falta de verdad y qué puede esperar.</p></li>
+        <li class="paso"><span class="paso-n">3</span><h3>Presupuesto por escrito</h3><p>Desglosado por partidas, para que sepas qué pagas en cada cosa antes de empezar.</p></li>
+        <li class="paso"><span class="paso-n">4</span><h3>Obra y entrega</h3><p>El mismo equipo de principio a fin, con fechas claras, y la casa limpia cuando terminamos.</p></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="cartel-wrap" id="contacto">
+  <p class="cartel-q">¿Prefieres hablarlo directamente? Aquí nos tienes.</p>
+  <div class="cartel">
+    <div class="cartel-head"><svg viewBox="0 0 28 23" aria-hidden="true"><path d="M2 2h24L14 20z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M14 2h12L14 20z" fill="#fff"/></svg>Cotacero Multiservicios SL</div>
+    <dl>
+      <div><dt>Obra</dt><dd>Reformas y construcción</dd></div>
+      <div><dt>Dirección</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Arturo+Barea+11+06011+Badajoz" target="_blank" rel="noopener">Calle Arturo Barea, 11<br>06011 Badajoz</a></dd></div>
+      <div><dt>Teléfono</dt><dd><a href="tel:+34607754293">607 754 293</a></dd></div>
+      <div><dt>Correo</dt><dd><a href="mailto:cotaceromultiservicios@gmail.com">cotaceromultiservicios@gmail.com</a></dd></div>
+    </dl>
+  </div>
+  <div class="postes" aria-hidden="true"></div>
+  <div class="suelo" aria-hidden="true"><svg viewBox="0 0 120 30"><path d="M8 8h22L19 28z" fill="none" stroke="#1C50BF" stroke-width="2"/><path d="M19 8h11L19 28z" fill="#1C50BF"/><text x="36" y="22" font-family="Anybody, sans-serif" font-weight="850" font-size="17" fill="#1C50BF">±0,00</text></svg></div>
+  <p class="legal">© 2026 Cotacero Multiservicios SL. Reformas integrales, tejados, fachadas, cocinas, baños, suelos, fontanería, electricidad, locales y obra nueva en Badajoz.</p>
+</footer>
+
+<div class="obra-bar" id="obraBar">
+  <button type="button" class="btn" data-open-obra>Pedir presupuesto <span class="cnt"></span></button>
+  <a class="btn btn-sec" href="tel:+34607754293" aria-label="Llamar al 607 754 293">Llamar</a>
+</div>
+
+<dialog class="obra" id="obraDlg" aria-labelledby="obra-t">
+  <form class="obra-in" id="obraForm" method="dialog" novalidate>
+    <div class="obra-top"><h2 id="obra-t">Tu obra</h2><button type="submit" class="pz-close" value="cancel">Cerrar</button></div>
+    <p class="obra-mode" id="obraMode"></p>
+    <ul class="obra-list" id="obraList"></ul>
+    <p class="obra-empty" id="obraEmpty">Todavía no has marcado nada en la casa. Puedes hacerlo ahora o contarnos abajo qué quieres hacer.</p>
+    <label class="f">Nombre<input name="nombre" autocomplete="name"></label>
+    <label class="f">Teléfono<input name="tel" type="tel" inputmode="tel" autocomplete="tel" required></label>
+    <label class="f">¿Dónde está la obra?<input name="donde" placeholder="Barrio o pueblo"></label>
+    <label class="f">¿Algo más que debamos saber?<textarea name="msg" rows="3" placeholder="Medidas, plazos, cómo está ahora…"></textarea></label>
+    <p class="err" id="formErr" role="alert"></p>
+    <div class="acts">
+      <button type="button" class="btn" id="sendWa">Enviar por WhatsApp</button>
+      <button type="button" class="btn btn-sec" id="sendMail">Enviar por correo</button>
+    </div>
+    <p class="sent" id="sent" hidden></p>
+    <p class="small">Tus datos solo se usan para contestarte. También puedes llamarnos al <a href="tel:+34607754293">607 754 293</a>.</p>
+  </form>
+</dialog>
+
+<noscript><p style="padding:1rem;text-align:center">Activa JavaScript para explorar la casa, o llámanos al <a href="tel:+34607754293">607 754 293</a>.</p></noscript>
+<script>
+(() => {
+'use strict';
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mqDesk = matchMedia('(min-width: 1000px)');
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+/* ================= geometría =================
+   Vista de casa de muñecas: punto de fuga V. Las paredes del fondo
+   son la abertura frontal escalada a S; los muebles van a F. */
+const V = [380, 290], S = .86, F = .92, SL = .5726;
+const R = n => Math.round(n * 10) / 10;
+const bp = (p, s = S) => [R(V[0] + (p[0] - V[0]) * s), R(V[1] + (p[1] - V[1]) * s)];
+const P = a => a.map(p => p.join(',')).join(' ');
+const MX = s => `matrix(${s} 0 0 ${s} ${R(V[0] * (1 - s))} ${R(V[1] * (1 - s))})`;
+const L0 = x => 108 + Math.abs(380 - x) * SL;           // línea de teja
+const poly = a => 'M' + a.map(p => p.join(' ')).join('L') + 'Z';
+const rectD = (x, y, w, h) => `M${x} ${y}h${w}v${h}h${-w}Z`;
+
+const ROOMS = {
+  salon:  [[172,330],[340,330],[340,470],[172,470]],
+  cocina: [[348,330],[478,330],[478,470],[348,470]],
+  bano:   [[486,330],[588,330],[588,470],[486,470]],
+  dormA:  [[172,318],[172,R(L0(172)+24)],[380,132],[396,R(L0(396)+24)],[396,318]],
+  dormB:  [[402,318],[402,R(L0(402)+24)],[588,R(L0(588)+24)],[588,318]]
+};
+const WINS = { salon:[262,356,312,408], cocina:[416,352,466,396], bano:[556,340,580,356], dormA:[190,262,216,296], dormB:[520,262,556,292] };
+const FA = [[160,470],[160,241],[380,115],[600,241],[600,470]];          // fachada
+const POUT = [[160,470],[160,258],[380,132],[600,258],[600,470]];       // muros cortados
+const chev = (a, b) => [[132,250+a],[380,108+a],[628,250+a],[628,250+b],[380,108+b],[132,250+b]];
+
+/* ================= contenido ================= */
+const MODES = {
+  casa:  { txt:'una casa', blurb:'En una casa podemos encargarnos de todo, del tejado a los cimientos.' },
+  piso:  { txt:'un piso',  blurb:'En un piso trabajamos de puertas para dentro y nos coordinamos con la comunidad para escombros, horarios y ascensor.' },
+  local: { txt:'un local', blurb:'En un local lo dejamos listo para abrir: distribución, instalaciones, aseos y escaparate.' }
+};
+const ORDER = ['cubierta','fachada','ventanas','dormitorios','salon','cocina','bano','suelos','instalaciones','jardin','cimientos'];
+const ZONES = {
+  cubierta:{ t:'Tejado y cubierta', short:'tejado', in:'casa', box:[124,92,512,190], mk:[262,156], lb:[-10,-14,'end'],
+    n:'Una gotera casi nunca sale justo debajo de donde entra el agua: revisamos el tejado entero.',
+    d:'Arreglamos goteras, cambiamos tejas rotas o la cubierta completa, e impermeabilizamos azoteas y terrazas.',
+    s:['Reparar goteras','Retejar con teja árabe o mixta','Impermeabilizar azoteas y terrazas','Aislamiento bajo cubierta','Canalones y bajantes','Revisión y limpieza del tejado'] },
+  fachada:{ t:'Fachada', short:'fachada', in:'casa local', box:[120,96,520,384], mk:[594,300], lb:[12,2],
+    n:'Una fachada bien hecha se nota en invierno, no solo en las fotos.',
+    d:'Reparamos grietas y humedades, enfoscamos, encalamos o pintamos, y aislamos por fuera para que la casa gaste menos.',
+    s:['Reparar grietas y desconchones','Tratar humedades que suben del suelo','Enfoscado y monocapa','Pintura exterior y encalado','Aislamiento por el exterior (SATE)','Zócalos de piedra o cerámica'],
+    local:{ t:'Escaparate y fachada', n:'El escaparate es lo primero que ve un cliente. Merece la pena pensarlo bien.',
+      d:'Cambiamos escaparates y puertas, colocamos rótulos, toldos y persianas, y adaptamos la entrada para que sea accesible.',
+      s:['Escaparates y puertas de vidrio','Rótulos y toldos','Persianas metálicas o enrollables','Rampa o entrada accesible','Reparar y pintar la fachada'], box:[150,300,460,180] } },
+  ventanas:{ t:'Ventanas y puertas', short:'ventanas', in:'casa piso', box:[160,236,440,240], mk:[528,262], lb:[0,-18,'middle'],
+    n:'Si entra frío con la ventana cerrada, el problema no es la calefacción.',
+    d:'Cambiamos ventanas y puertas por otras que cierren bien y aíslen del calor de agosto y del frío de enero.',
+    s:['Ventanas de PVC o aluminio con rotura de puente térmico','Persianas y motores','Puerta de entrada','Puertas de interior','Rejas y cerramientos de terraza','Abrir o ampliar huecos'],
+    piso:{ box:[160,320,440,160] } },
+  dormitorios:{ t:'Dormitorios y desván', short:'dormitorios', in:'casa', box:[166,124,428,200], mk:[300,262], lb:[10,-4], ba:[166,126,428,196],
+    n:'Un desván con buen aislamiento puede ser la habitación más agradable de la casa.',
+    d:'Quitamos gotelé, levantamos tabiques de pladur, hacemos armarios empotrados y convertimos el desván en una habitación más.',
+    s:['Quitar gotelé y alisar paredes','Pintura interior','Tabiques y techos de pladur','Armarios empotrados','Convertir el desván en habitación','Aislamiento acústico entre habitaciones'] },
+  salon:{ t:'Salón', short:'salón', in:'casa piso local', box:[166,326,180,148], mk:[236,402], lb:[10,-4], ba:[166,326,180,148],
+    n:'Tirar un tabique cambia la casa entera, pero antes hay que comprobar que no es de carga.',
+    d:'Unimos espacios, bajamos techos para meter luz indirecta y renovamos el salón de suelo a techo.',
+    s:['Tirar tabiques (comprobando muros de carga)','Falsos techos con iluminación','Chimeneas y estufas','Puertas correderas','Molduras y acabados'],
+    piso:{ n:'En un piso, antes de tirar un tabique miramos los planos del edificio.', s:['Quitar gotelé y pintar','Tirar tabiques (comprobando muros de carga)','Falsos techos con iluminación','Pladur y aislamiento acústico','Puertas correderas'] },
+    local:{ t:'Zona de clientes', n:'En un local, la distribución decide cuántos clientes caben y cómo se mueven.',
+      d:'Distribuimos el espacio, ponemos techos registrables e iluminación, y dejamos paredes y mostradores terminados.',
+      s:['Distribución del local','Falsos techos e iluminación','Pladur y pintura','Mostradores de obra'] } },
+  cocina:{ t:'Cocina', short:'cocina', in:'casa piso local', box:[343,326,140,148], mk:[412,418], lb:[10,-4], ba:[322,326,182,148],
+    n:'Mover el fregadero de sitio es posible; solo hay que decidirlo antes de alicatar.',
+    d:'Reforma completa o por partes: muebles, encimera, alicatado, fontanería y electricidad, todo con el mismo equipo.',
+    s:['Reforma completa de cocina','Muebles y encimera','Alicatado y frente de cocina','Abrir la cocina al salón','Tomas para electrodomésticos','Campana y salida de humos'],
+    local:{ t:'Barra u obrador', n:'En hostelería, la salida de humos conviene resolverla antes que nada.',
+      d:'Barras de obra, cocinas industriales, alicatados fáciles de limpiar y tomas de agua y desagüe donde las necesitas.',
+      s:['Barra de obra','Cocina industrial y salida de humos','Alicatado apto para hostelería','Tomas de agua y desagües'] } },
+  bano:{ t:'Baño', short:'baño', in:'casa piso local', box:[481,326,112,148], mk:[530,402], lb:[10,-4], ba:[452,326,170,148],
+    n:'Cambiar la bañera por un plato de ducha se puede hacer sin reformar el baño entero.',
+    d:'Desde quitar la bañera hasta una reforma completa, incluido el baño adaptado para personas mayores.',
+    s:['Cambiar bañera por plato de ducha','Reforma completa de baño','Alicatado y solado','Sanitarios, muebles y mamparas','Baño adaptado','Arreglar fugas y atascos'],
+    local:{ t:'Aseos', n:'Un aseo accesible suele ser necesario para abrir al público.',
+      d:'Aseos para clientes y para el personal, con sanitarios pensados para uso intensivo.',
+      s:['Aseo adaptado','Aseos separados para clientes y personal','Sanitarios y grifería de uso intensivo','Alicatado y solado'] } },
+  suelos:{ t:'Suelos', short:'suelos', in:'casa piso local', box:[160,410,440,70], mk:[300,456], lb:[10,0],
+    n:'Si el suelo no está a nivel, ningún pavimento queda bien. Por eso empezamos por ahí.',
+    d:'Levantamos el suelo viejo o colocamos encima, nivelamos y terminamos con el acabado que elijas.',
+    s:['Porcelánico y gres','Tarima y suelo laminado','Microcemento','Nivelar y recrecer suelos','Pulir terrazo y mármol','Rodapiés'],
+    local:{ s:['Suelos de alto tránsito','Porcelánico y gres','Microcemento','Nivelar y recrecer suelos','Rodapiés'] } },
+  instalaciones:{ t:'Fontanería y electricidad', short:'instalaciones', in:'casa piso local', box:null, mk:[210,354], lb:[-8,-12,'end'],
+    n:'Lo que no se ve es lo que más importa en una reforma.',
+    d:'Renovamos tuberías, desagües y cableado antiguos para que la casa sea segura y cumpla la normativa actual.',
+    s:['Cambiar tuberías antiguas de plomo o hierro','Desagües y saneamiento','Instalación eléctrica nueva','Cuadro eléctrico y enchufes','Termos, calderas y aerotermia','Aire acondicionado'],
+    local:{ s:['Instalación eléctrica para la actividad','Climatización y ventilación','Iluminación','Fontanería y desagües'] } },
+  jardin:{ t:'Patio y jardín', short:'patio', in:'casa', box:[600,300,196,176], mk:[722,352], lb:[0,-18,'middle'],
+    n:'En Badajoz, un patio bien hecho se disfruta casi todo el año.',
+    d:'Solados exteriores, muros, pérgolas y todo lo necesario para aprovechar el exterior.',
+    s:['Solar patios y terrazas','Muros y vallas','Pérgolas y porches','Barbacoas de obra','Drenaje y riego'] },
+  cimientos:{ t:'Obra nueva y ampliaciones', short:'cimientos', in:'casa', box:[136,462,488,74], mk:[262,500], lb:[10,4],
+    n:'Todo lo que queda bien arriba empieza aquí abajo, en la cota cero.',
+    d:'Construimos desde cero o ampliamos lo que ya tienes: cimentación, soleras, muros y estructura.',
+    s:['Cimentación y soleras','Ampliaciones de vivienda','Muros y estructuras','Naves y almacenes','Vivienda nueva'] }
+};
+
+/* ================= paletas y mobiliario ================= */
+const PAL_NEW = {
+  salon:{ wall:'#EAD9BD', side:'#D8C3A2', ceil:'#F1E6D3', floor:'url(#p-tarima)' },
+  cocina:{ wall:'#F1ECE3', side:'#DDD4C5', ceil:'#F6F2EB', floor:'url(#p-tile)' },
+  bano:{ wall:'url(#p-wtile)', side:'#C9C0B3', ceil:'#EFEAE2', floor:'url(#p-tile2)' },
+  dormA:{ wall:'#E5C3A9', side:'#D3AD90', ceil:'#EBD5C3', floor:'url(#p-tarima)' },
+  dormB:{ wall:'#DED6C8', side:'#CBC1B1', ceil:'#E8E2D7', floor:'url(#p-tarima)' }
+};
+const PAL_OLD = {
+  salon:{ wall:'url(#p-gotele)', side:'#CDBD86', ceil:'#E9DDB4', floor:'url(#p-terrazo)' },
+  cocina:{ wall:'url(#p-azulejo)', side:'#D9CDAF', ceil:'#E9DDB4', floor:'url(#p-terrazo)' },
+  bano:{ wall:'url(#p-verde)', side:'#8FAE98', ceil:'#E9DDB4', floor:'url(#p-gresrojo)' },
+  dormA:{ wall:'url(#p-gotele)', side:'#CDBD86', ceil:'#E9DDB4', floor:'url(#p-terrazo)' },
+  dormB:{ wall:'url(#p-gotele)', side:'#CDBD86', ceil:'#E9DDB4', floor:'url(#p-gresrojo)' }
+};
+const winNew = ([x0,y0,x1,y1]) => { const w = x1-x0, h = y1-y0, cx = (x0+x1)/2;
+  return `<rect x="${x0-3}" y="${y0-3}" width="${w+6}" height="${h+6}" fill="#FBFAF7"/><rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="#CBD9E3"/><path d="M${cx} ${y0}V${y1}" stroke="#FBFAF7" stroke-width="2.4"/><path d="M${x0+3} ${R(y0+h*.75)}L${R(x0+w*.4)} ${R(y0+h*.3)}" stroke="#E6EEF4" stroke-width="2"/><rect x="${x0-6}" y="${y1+3}" width="${w+12}" height="3.5" fill="#DCD0BC"/>`; };
+const winOld = ([x0,y0,x1,y1]) => { const w = x1-x0, h = y1-y0, cx = (x0+x1)/2; let sl = '';
+  for (let y = y0 + 2; y < y0 + h * .45; y += 3) sl += `M${x0} ${y}H${x1}`;
+  return `<rect x="${x0-3}" y="${y0-3}" width="${w+6}" height="${h+6}" fill="#7A5234"/><rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="#B7C1BF"/><path d="M${cx} ${y0}V${y1}" stroke="#7A5234" stroke-width="2"/><rect x="${x0}" y="${y0}" width="${w}" height="${R(h*.45)}" fill="#CDBD93"/><path d="${sl}" stroke="#A9996F" stroke-width=".8"/><rect x="${x0-5}" y="${y1+3}" width="${w+10}" height="3" fill="#8C7A62"/>`; };
+const base = (x0, x1, y, c, h = 5) => `<rect x="${x0}" y="${y-h}" width="${x1-x0}" height="${h}" fill="${c}"/>`;
+const stools = xs => xs.map(x => `<rect x="${x}" y="444" width="12" height="4" rx="1" fill="#B9603D"/><path d="M${x+2} 448l-2 20M${x+10} 448l2 20" stroke="#3B342F" stroke-width="1.5"/>`).join('');
+
+const ITEMS_NEW = {
+  salon:{
+    w: winNew(WINS.salon) + base(172,340,470,'#D9CDB8') +
+      `<rect x="176" y="372" width="12" height="18" rx="1" fill="#ECE7DE" stroke="#8A8177"/><path d="M178 377h8M178 381h8" stroke="#8A8177" stroke-width=".8"/>` +
+      `<g class="m-home"><rect x="198" y="362" width="40" height="30" fill="#FBFAF7" stroke="#8A8177" stroke-width="1.2"/><circle cx="212" cy="377" r="8" fill="#B9603D"/><rect x="221" y="368" width="11" height="18" fill="#C89B3C"/></g>` +
+      `<g class="m-shop"><rect x="200" y="358" width="34" height="38" fill="#3B342F" stroke="#9C7A5E" stroke-width="2"/><path d="M206 368h20M206 375h14M206 382h18M206 389h10" stroke="#F3EFE8" stroke-width="1.4" stroke-linecap="round"/></g>`,
+    f: `<g class="m-home"><rect x="190" y="428" width="98" height="22" rx="5" fill="#8C7F70"/><rect x="186" y="446" width="106" height="17" rx="4" fill="#A19383"/><rect x="181" y="438" width="12" height="27" rx="4" fill="#8C7F70"/><rect x="285" y="438" width="12" height="27" rx="4" fill="#8C7F70"/><rect x="200" y="434" width="22" height="14" rx="4" fill="#B5603D"/><rect x="252" y="434" width="22" height="14" rx="4" fill="#C89B3C"/><path d="M190 465v4M288 465v4" stroke="#4A413A" stroke-width="3"/><path d="M316 404V468" stroke="#3B342F" stroke-width="2"/><path d="M307 404h18l-4-12h-10z" fill="#C89B3C"/><ellipse cx="316" cy="469" rx="7" ry="2" fill="#3B342F"/></g>` +
+       `<g class="m-shop"><path d="M214 330V374M290 330V374" stroke="#3B342F" stroke-width="1.2"/><path d="M206 382l8-8 8 8zM282 382l8-8 8 8z" fill="#3B342F"/><rect x="194" y="430" width="40" height="4" rx="1" fill="#E3DCD0"/><path d="M214 434V466" stroke="#3B342F" stroke-width="2.5"/><rect x="205" y="465" width="18" height="3" fill="#3B342F"/><rect x="270" y="430" width="40" height="4" rx="1" fill="#E3DCD0"/><path d="M290 434V466" stroke="#3B342F" stroke-width="2.5"/><rect x="281" y="465" width="18" height="3" fill="#3B342F"/>${stools([180,236,256,312])}</g>`
+  },
+  cocina:{
+    w: winNew(WINS.cocina) +
+      `<g class="m-home"><rect x="350" y="386" width="126" height="42" fill="url(#p-metro)"/><rect x="352" y="346" width="54" height="38" fill="#7B7166"/><path d="M379 346V384" stroke="#6A6157" stroke-width="1.2"/><path d="M364 386h28l-3 9h-22z" fill="#B9B2A7"/><rect x="350" y="426" width="126" height="6" fill="#E6DFD3"/><rect x="352" y="432" width="122" height="33" fill="#7B7166"/><path d="M394 432V465M434 432V465" stroke="#6A6157" stroke-width="1.2"/><rect x="362" y="438" width="28" height="22" fill="#3B342F"/><rect x="365" y="442" width="22" height="9" fill="#57504A"/><rect x="364" y="423.5" width="26" height="2.5" fill="#2E2925"/><rect x="424" y="426" width="32" height="3" fill="#B9B2A7"/><path d="M448 426v-9q0-4-5-4" stroke="#8A8177" stroke-width="2" fill="none"/><rect x="350" y="465" width="126" height="5" fill="#5B5047"/></g>` +
+      `<g class="m-shop"><rect x="350" y="386" width="126" height="40" fill="url(#p-metro)"/><rect x="356" y="372" width="58" height="3" fill="#9C7A5E"/><rect x="360" y="356" width="5" height="16" fill="#7F8A5C"/><rect x="368" y="358" width="5" height="14" fill="#B9603D"/><rect x="376" y="354" width="5" height="18" fill="#3B342F"/><rect x="384" y="360" width="5" height="12" fill="#C89B3C"/><rect x="392" y="356" width="5" height="16" fill="#8A8177"/><rect x="400" y="358" width="5" height="14" fill="#7F8A5C"/></g>`,
+    f: `<g class="m-shop"><rect x="352" y="422" width="124" height="6" fill="#E6DFD3"/><rect x="356" y="428" width="116" height="40" fill="#7B7166"/><path d="M356 450h116" stroke="#6A6157" stroke-width="1.2"/><rect x="436" y="402" width="28" height="20" rx="2" fill="#B9B2A7"/><rect x="440" y="406" width="20" height="6" fill="#3B342F"/><path d="M446 412v6M454 412v6" stroke="#3B342F" stroke-width="2"/><rect x="402" y="416" width="7" height="6" fill="#FBFAF7"/><rect x="412" y="416" width="7" height="6" fill="#FBFAF7"/></g>`
+  },
+  bano:{
+    w: winNew(WINS.bano) +
+      `<rect x="492" y="378" width="24" height="36" rx="3" fill="#D3DEE5" stroke="#B9B2A7" stroke-width="1.2"/><rect x="488" y="430" width="32" height="4" fill="#E6DFD3"/><rect x="490" y="434" width="28" height="17" fill="#9C6B48"/><path d="M490 442.5h28" stroke="#86593A"/><path d="M504 430v-6h4" stroke="#8A8177" stroke-width="1.6" fill="none"/><rect x="528" y="410" width="11" height="7" rx="1" fill="#FBFAF7" stroke="#CFC6B8"/><path d="M522 440h22v5q0 11-11 11t-11-11z" fill="#FBFAF7" stroke="#CFC6B8"/><rect x="548" y="465" width="38" height="5" fill="#FBFAF7"/><path d="M578 364v8" stroke="#8A8177" stroke-width="2"/><rect x="566" y="371" width="18" height="3" fill="#8A8177"/><circle cx="578" cy="414" r="2.5" fill="#8A8177"/><rect x="545" y="364" width="3" height="102" fill="#CBD9E3" opacity=".85"/>`,
+    f: ''
+  },
+  dormA:{
+    w: winNew(WINS.dormA) + base(172,396,318,'#C9A386',4),
+    f: `<rect x="238" y="270" width="84" height="30" rx="3" fill="#8C6A50"/><rect x="232" y="296" width="96" height="16" rx="3" fill="#F1ECE3"/><rect x="232" y="303" width="96" height="9" rx="2" fill="#B5603D"/><rect x="244" y="289" width="30" height="9" rx="3" fill="#FBFAF7"/><rect x="286" y="289" width="30" height="9" rx="3" fill="#FBFAF7"/><path d="M235 312v6M325 312v6" stroke="#5E4636" stroke-width="3"/><rect x="336" y="300" width="18" height="18" fill="#9C7A5E"/><path d="M340 294h10l-2-8h-6z" fill="#C89B3C"/><path d="M345 294v6" stroke="#3B342F"/>`
+  },
+  dormB:{
+    w: winNew(WINS.dormB) + base(402,588,318,'#BDB2A1',4) +
+      `<rect x="426" y="254" width="56" height="3" fill="#9C7A5E"/><rect x="430" y="240" width="5" height="14" fill="#B9603D"/><rect x="436" y="242" width="4" height="12" fill="#7F8A5C"/><rect x="441" y="238" width="6" height="16" fill="#3B342F"/><rect x="448" y="243" width="4" height="11" fill="#C89B3C"/><rect x="462" y="246" width="10" height="8" rx="2" fill="#A94B2A"/>`,
+    f: `<rect x="456" y="284" width="92" height="4" fill="#9C7A5E"/><path d="M461 288v30M543 288v30" stroke="#7A5E47" stroke-width="3"/><path d="M488 284l4-12h18l-2 12z" fill="#3B342F"/><rect x="494" y="288" width="24" height="12" rx="2" fill="#6F665C"/><rect x="494" y="300" width="24" height="4" rx="1" fill="#5B5047"/><path d="M497 304v14M515 304v14" stroke="#3B342F" stroke-width="2"/><path d="M560 318l-2-12h14l-2 12z" fill="#A94B2A"/><path d="M565 306c-6-8-2-16 0-18M565 306c4-6 10-8 12-8M565 306c-2-6-8-10-11-9" stroke="#7F8A5C" stroke-width="2.4" fill="none" stroke-linecap="round"/>`
+  }
+};
+
+const ITEMS_OLD = {
+  salon:{
+    w: winOld(WINS.salon) + base(172,340,470,'#6B4A33',7) +
+      `<rect x="177" y="374" width="10" height="14" fill="#EDE7DC" stroke="#6B4A33"/><circle cx="182" cy="379" r="1.6" fill="#3B342F"/><circle cx="182" cy="384" r="1.6" fill="#3B342F"/>` +
+      `<rect x="196" y="370" width="52" height="100" fill="#5E3F2A"/><rect x="200" y="376" width="20" height="40" fill="#8C7A62"/><rect x="224" y="376" width="20" height="40" fill="#8C7A62"/><path d="M200 424h44M222 424v42" stroke="#3E2A1C" stroke-width="1.5"/><circle cx="218" cy="446" r="1.5" fill="#C89B3C"/><circle cx="226" cy="446" r="1.5" fill="#C89B3C"/>`,
+    f: `<path d="M256 330V346" stroke="#3B342F" stroke-width="1.2"/><path d="M242 352q14-10 28 0M246 352v4M266 352v4M256 346v8" stroke="#C89B3C" stroke-width="1.5" fill="none"/><circle cx="246" cy="358" r="2.6" fill="#F2E3A6"/><circle cx="266" cy="358" r="2.6" fill="#F2E3A6"/><circle cx="256" cy="356" r="2.6" fill="#F2E3A6"/>` +
+       `<rect x="262" y="428" width="40" height="24" rx="6" fill="#6B4A33"/><rect x="258" y="446" width="48" height="16" rx="4" fill="#7E5A3F"/><rect x="254" y="440" width="10" height="24" rx="4" fill="#6B4A33"/><rect x="300" y="440" width="10" height="24" rx="4" fill="#6B4A33"/><path d="M262 466v3M302 466v3" stroke="#3E2A1C" stroke-width="2"/><path d="M274 430h16l-2 6h-12z" fill="#F6F3EE"/>`
+  },
+  cocina:{
+    w: winOld(WINS.cocina) +
+      `<rect x="352" y="346" width="50" height="34" fill="#6B4A33"/><path d="M377 346v34" stroke="#4E3524"/><circle cx="373" cy="372" r="1.3" fill="#C89B3C"/><circle cx="381" cy="372" r="1.3" fill="#C89B3C"/><rect x="390" y="333" width="50" height="4" rx="2" fill="#FBFAF7"/><rect x="350" y="426" width="126" height="6" fill="url(#p-terrazo)"/><rect x="392" y="432" width="82" height="38" fill="#7A5234"/><path d="M433 432v38" stroke="#5E3F2A" stroke-width="1.2"/><rect x="396" y="436" width="33" height="30" fill="none" stroke="#5E3F2A"/><rect x="437" y="436" width="33" height="30" fill="none" stroke="#5E3F2A"/><circle cx="426" cy="451" r="1.4" fill="#C89B3C"/><circle cx="440" cy="451" r="1.4" fill="#C89B3C"/><rect x="356" y="426" width="32" height="44" fill="#EDE7DC" stroke="#BEB4A4"/><rect x="360" y="440" width="24" height="18" fill="#3B342F" opacity=".75"/><circle cx="362" cy="432" r="1.6" fill="#3B342F"/><circle cx="368" cy="432" r="1.6" fill="#3B342F"/><circle cx="374" cy="432" r="1.6" fill="#3B342F"/><circle cx="380" cy="432" r="1.6" fill="#3B342F"/><rect x="426" y="426" width="30" height="3" fill="#9C958A"/><path d="M444 426v-8h-5" stroke="#8A8177" stroke-width="2" fill="none"/>`,
+    f: `<rect x="398" y="444" width="17" height="26" rx="7" fill="#E07A2E"/><rect x="403" y="438" width="7" height="7" fill="#8A8177"/><path d="M400 452h13" stroke="#C9661E" stroke-width="1.2"/>`
+  },
+  bano:{
+    w: `<rect x="486" y="330" width="102" height="44" fill="url(#p-gotele)"/><path d="M486 374h102" stroke="#7FA08A" stroke-width="2"/>` + winOld(WINS.bano) +
+      `<rect x="492" y="382" width="18" height="24" fill="#C3CDD1" stroke="#6B4A33" stroke-width="1.5"/><rect x="490" y="377" width="22" height="4" fill="#E9E4DA"/><path d="M488 418h26l-3 7h-20z" fill="#F1ECE3" stroke="#C9BFAE"/><rect x="497" y="425" width="8" height="45" fill="#F1ECE3" stroke="#C9BFAE"/><rect x="518" y="434" width="68" height="36" rx="5" fill="#E8C7BE" stroke="#C99F94"/><path d="M518 440h68" stroke="#C99F94"/><path d="M528 434v-6h5" stroke="#8A8177" stroke-width="1.6" fill="none"/><path d="M518 352h68" stroke="#8A8177" stroke-width="1.5"/><path d="M562 353h22v78h-22z" fill="#D4C39A"/><path d="M567 354v76M573 354v76M579 354v76" stroke="#B8A57A"/>`,
+    f: ''
+  },
+  dormA:{
+    w: winOld(WINS.dormA) + base(172,396,318,'#6B4A33',6) +
+      `<path d="M222 258c10-6 26-4 30 6s-4 18-14 20-22-2-24-10 2-12 8-16z" fill="#C7B477" opacity=".75"/><rect x="336" y="262" width="54" height="56" fill="#5E3F2A"/><path d="M363 262v56" stroke="#3E2A1C" stroke-width="1.5"/><rect x="340" y="268" width="19" height="42" fill="#C3CDD1" opacity=".55"/><circle cx="360" cy="290" r="1.3" fill="#C89B3C"/><circle cx="366" cy="290" r="1.3" fill="#C89B3C"/>`,
+    f: `<path d="M238 300V272h84V300" fill="none" stroke="#3B342F" stroke-width="2.2"/><path d="M252 274v26M266 274v26M280 274v26M294 274v26M308 274v26" stroke="#3B342F" stroke-width="1.2"/><circle cx="238" cy="270" r="2.5" fill="#C89B3C"/><circle cx="322" cy="270" r="2.5" fill="#C89B3C"/><rect x="232" y="298" width="96" height="14" rx="2" fill="#E8DDC8"/><rect x="232" y="303" width="96" height="9" fill="#8E9A72"/><path d="M235 312v6M325 312v6" stroke="#3B342F" stroke-width="2.2"/>`
+  },
+  dormB:{
+    w: winOld(WINS.dormB) + base(402,588,318,'#6B4A33',6) + `<path d="M494 202V232" stroke="#3B342F"/><circle cx="494" cy="235" r="4" fill="#F2E3A6" stroke="#C9B67A"/>`,
+    f: `<rect x="428" y="284" width="40" height="34" fill="#B9935F"/><path d="M448 284v34" stroke="#D6BE8F" stroke-width="3"/><rect x="434" y="262" width="30" height="22" fill="#C6A472"/><path d="M434 270h30" stroke="#D9C49A" stroke-width="2"/><rect x="476" y="296" width="32" height="22" fill="#A98552"/><path d="M530 318v-30h20v30M530 300h20" stroke="#6B4A33" stroke-width="2.4" fill="none"/>`
+  }
+};
+
+/* ================= dibujo SVG ================= */
+const PATTERNS = `
+<pattern id="p-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#857C72"/><path d="M0 0V6" stroke="#9E958A" stroke-width="2"/></pattern>
+<pattern id="p-neigh" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="9" fill="#D6C5A6"/><path d="M0 0V9" stroke="#C2AF8D" stroke-width="2"/></pattern>
+<pattern id="p-earth" width="30" height="20" patternUnits="userSpaceOnUse"><rect width="30" height="20" fill="#B89C74"/><circle cx="4" cy="5" r="1.4" fill="#A0835D"/><circle cx="18" cy="12" r="1.8" fill="#A0835D"/><circle cx="26" cy="4" r="1" fill="#CDB38C"/><circle cx="10" cy="16" r="1.1" fill="#CDB38C"/><path d="M20 3l3 1M6 11l3-1" stroke="#9C7F59"/></pattern>
+<pattern id="p-conc" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#B8B1A6"/><path d="M3 4l2-2 1 3zM9 10l3-1-1 3z" fill="#9A9388"/><circle cx="10" cy="3" r=".9" fill="#8E877C"/><circle cx="4" cy="11" r=".9" fill="#8E877C"/></pattern>
+<pattern id="p-gravel" width="10" height="8" patternUnits="userSpaceOnUse"><rect width="10" height="8" fill="#A69D91"/><circle cx="3" cy="3" r="2" fill="#8F867B"/><circle cx="8" cy="6" r="1.6" fill="#958C81"/></pattern>
+<pattern id="p-insul" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#EAD6A2"/><path d="M0 7Q2.5 1 5 7T10 7" fill="none" stroke="#C7A964"/></pattern>
+<pattern id="p-tarima" width="44" height="12" patternUnits="userSpaceOnUse"><rect width="44" height="12" fill="#B98B5D"/><path d="M0 5.5H44M0 11.5H44M8 0V6M30 6V12" stroke="#9D7149"/></pattern>
+<pattern id="p-tile" width="22" height="9" patternUnits="userSpaceOnUse"><rect width="22" height="9" fill="#D1C8B9"/><path d="M0 .5H22M.5 0V9" stroke="#B9AE9F"/></pattern>
+<pattern id="p-tile2" width="26" height="10" patternUnits="userSpaceOnUse"><rect width="26" height="10" fill="#BDB3A6"/><path d="M0 .5H26M.5 0V10" stroke="#A59B8E"/></pattern>
+<pattern id="p-wtile" width="24" height="34" patternUnits="userSpaceOnUse"><rect width="24" height="34" fill="#DCD5CB"/><path d="M0 .5H24M.5 0V34" stroke="#C7BEB2"/></pattern>
+<pattern id="p-metro" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#F3EFE8"/><path d="M0 .5H14M0 6.5H14M.5 0V6M7.5 6V12" stroke="#D4CCBF"/></pattern>
+<pattern id="p-gotele" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#E2D29E"/><circle cx="2" cy="2" r="1.1" fill="#CFBE86"/><circle cx="5.5" cy="5" r=".9" fill="#D5C58E"/></pattern>
+<pattern id="p-terrazo" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#C8B9A0"/><circle cx="3" cy="4" r="1.2" fill="#8E7C66"/><circle cx="11" cy="3" r=".8" fill="#E6DCC9"/><circle cx="8" cy="11" r="1.4" fill="#A69179"/><circle cx="14" cy="13" r=".9" fill="#7C6B57"/><circle cx="2" cy="13" r=".7" fill="#E6DCC9"/></pattern>
+<pattern id="p-gresrojo" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#A5553A"/><path d="M0 .5H14M.5 0V8" stroke="#8B4430"/></pattern>
+<pattern id="p-verde" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#A8C4B0"/><path d="M0 .5H10M.5 0V10" stroke="#8EAD98"/></pattern>
+<pattern id="p-azulejo" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#EFE5CA"/><path d="M0 .5H14M.5 0V14" stroke="#D6C9A8"/><circle cx="7.5" cy="7.5" r="2" fill="#B5793F"/><circle cx="7.5" cy="3.8" r="1" fill="#7D9A62"/><circle cx="7.5" cy="11.2" r="1" fill="#7D9A62"/><circle cx="3.8" cy="7.5" r="1" fill="#7D9A62"/><circle cx="11.2" cy="7.5" r="1" fill="#7D9A62"/></pattern>`;
+
+function shell(Pf, c) {
+  const B = Pf.map(p => bp(p)), n = Pf.length, maxY = Math.max(...Pf.map(p => p[1]));
+  let s = `<polygon points="${P(Pf)}" fill="${c.side}"/>`;
+  for (let i = 0; i < n; i++) {
+    const a = Pf[i], b = Pf[(i + 1) % n];
+    if (a[0] === b[0]) continue;
+    const floor = a[1] === maxY && b[1] === maxY;
+    s += `<polygon points="${P([a, b, B[(i + 1) % n], B[i]])}" fill="${floor ? c.floor : c.ceil}"/>`;
+  }
+  return s + `<polygon points="${P(B)}" fill="${c.wall}"/>`;
+}
+const interior = (pal, items) => Object.keys(ROOMS).map(r =>
+  `<g clip-path="url(#cp-${r})">${shell(ROOMS[r], pal[r])}<g transform="${MX(S)}">${items[r].w}</g><g transform="${MX(F)}">${items[r].f}</g></g>`).join('');
+
+/* formas de cada zona (para tocar, iluminar y recortar) */
+const winBack = k => { const [x0,y0,x1,y1] = WINS[k], a = bp([x0-3,y0-3]), b = bp([x1+3,y1+3]); return rectD(a[0], a[1], R(b[0]-a[0]), R(b[1]-a[1])); };
+const floorQuad = k => { const p = ROOMS[k]; return poly([p[3], p[2], bp(p[2]), bp(p[3])]); };
+const cq = [bp([176,372]), bp([188,390])];
+const SHAPES = {
+  cubierta: poly([[132,240],[380,98],[628,240],[628,274],[380,132],[132,274]]),
+  fachada: poly(FA),
+  poche: poly(POUT) + Object.values(ROOMS).map(poly).join(''),
+  dormitorios: poly(ROOMS.dormA) + poly(ROOMS.dormB),
+  salon: poly(ROOMS.salon), cocina: poly(ROOMS.cocina), bano: poly(ROOMS.bano),
+  suelos: ['salon','cocina','bano'].map(floorQuad).join(''),
+  ventanas: Object.keys(WINS).map(winBack).join(''),
+  cuadro: rectD(cq[0][0]-3, cq[0][1]-3, R(cq[1][0]-cq[0][0]+6), R(cq[1][1]-cq[0][1]+6)),
+  house: rectD(110, 90, 540, 460),
+  jardin: rectD(604, 300, 192, 172),
+  cimientos: rectD(140, 470, 480, 62)
+};
+const shapeFor = z => z === 'fachada' ? (state.closed ? 'fachada' : 'poche') : z === 'instalaciones' ? 'cuadro' : z;
+
+function roofTiles() {
+  let out = '', N = 22, ang = R(Math.atan2(142, 248) * 180 / Math.PI);
+  for (let k = 0; k < N; k++) {
+    const t = (k + .5) / N, c = k % 2 ? '#A94B2A' : '#B9603D';
+    const tile = (x, y, a, i) => `<g class="tile" data-i="${i}"><path transform="translate(${R(x)} ${R(y)}) rotate(${a})" d="M-6.6 0A6.6 6.6 0 0 1 6.6 0Z" fill="${c}" stroke="#8A3A1F" stroke-width=".8"/></g>`;
+    out += tile(132 + 248 * t, 250 - 142 * t, -ang, k) + tile(628 - 248 * t, 250 - 142 * t, ang, k);
+  }
+  return out + `<g class="tile" data-i="${N}"><path d="M370 108A10 10 0 0 1 390 108Z" fill="#8A3A1F"/></g>`;
+}
+
+function cotas() {
+  const lv = [[318,'+3,20'],[250,'+4,60'],[108,'+7,62']];
+  let s = `<path d="M112 108V470" stroke="#8A8177"/>`;
+  lv.forEach(([y, t]) => { s += `<path d="M100 ${y}H126" stroke="#8A8177"/><path d="M106 ${y-10}h12l-6 10z" fill="none" stroke="#2E2925" stroke-width="1.2"/><path d="M112 ${y-10}h6l-6 10z" fill="#2E2925"/><text class="cota-t" x="98" y="${y-3}" text-anchor="end">${t}</text>`; });
+  return s;
+}
+
+function houseSVG() {
+  const cps = Object.entries(ROOMS).map(([k, p]) => `<clipPath id="cp-${k}"><polygon points="${P(p)}"/></clipPath>`).join('');
+  const zs = Object.entries(SHAPES).map(([k, d]) => `<path id="z-${k}" d="${d}"${k === 'poche' ? ' fill-rule="evenodd"' : ''}/>`).join('');
+  const hit = z => `<use href="#z-${z === 'fachada' ? 'poche' : z === 'instalaciones' ? 'cuadro' : z}" class="hit" data-z="${z}"/>`;
+  return `<defs>${PATTERNS}${cps}${zs}
+    <mask id="m-spot" maskUnits="userSpaceOnUse" x="-400" y="-400" width="1600" height="1400"><rect x="-400" y="-400" width="1600" height="1400" fill="#fff"/><use id="spotCut" href="#z-salon" fill="#000"/></mask>
+    <g id="int-old">${interior(PAL_OLD, ITEMS_OLD)}</g></defs>
+  <rect id="earth" x="24" y="471" width="766" height="100" fill="url(#p-earth)"/>
+  <g id="found">
+    <rect x="160" y="482" width="440" height="8" fill="url(#p-gravel)"/>
+    <rect x="150" y="482" width="36" height="44" fill="url(#p-conc)" stroke="#7E776C" stroke-width=".8"/>
+    <rect x="574" y="482" width="36" height="44" fill="url(#p-conc)" stroke="#7E776C" stroke-width=".8"/>
+    <rect x="332" y="482" width="24" height="32" fill="url(#p-conc)" stroke="#7E776C" stroke-width=".8"/>
+    <rect x="470" y="482" width="24" height="32" fill="url(#p-conc)" stroke="#7E776C" stroke-width=".8"/>
+    <g fill="#3B342F"><circle cx="158" cy="518" r="1.7"/><circle cx="168" cy="518" r="1.7"/><circle cx="178" cy="518" r="1.7"/><circle cx="582" cy="518" r="1.7"/><circle cx="592" cy="518" r="1.7"/><circle cx="602" cy="518" r="1.7"/><circle cx="340" cy="508" r="1.5"/><circle cx="348" cy="508" r="1.5"/><circle cx="478" cy="508" r="1.5"/><circle cx="486" cy="508" r="1.5"/></g>
+    <rect x="160" y="470" width="440" height="12" fill="url(#p-conc)" stroke="#7E776C" stroke-width=".8"/>
+  </g>
+  <g id="garden" class="only-casa">
+    <g class="grow"><rect x="604" y="465" width="26" height="6" fill="#BDB3A6"/><rect x="632" y="465" width="26" height="6" fill="#B3A99B"/><rect x="660" y="465" width="26" height="6" fill="#BDB3A6"/></g>
+    <g class="grow"><path d="M637 470l-3-15h20l-3 15z" fill="#A94B2A"/><circle cx="640" cy="449" r="4" fill="#7F8A5C"/><circle cx="648" cy="447" r="4" fill="#6F7A50"/><circle cx="638" cy="444" r="2.6" fill="#B5462A"/><circle cx="646" cy="441" r="2.6" fill="#C4563A"/><circle cx="652" cy="446" r="2.4" fill="#B5462A"/></g>
+    <g class="grow tree"><path d="M722 470C719 455 715 445 719 432 722 422 715 414 711 404M719 432C725 424 733 418 740 410M716 446C708 440 702 436 698 428" fill="none" stroke="#6B5444" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="704" cy="406" rx="20" ry="13" fill="#7F8A5C"/><ellipse cx="740" cy="404" rx="22" ry="14" fill="#7F8A5C"/><ellipse cx="722" cy="388" rx="27" ry="17" fill="#8B9670"/><ellipse cx="696" cy="424" rx="12" ry="8" fill="#6F7A55"/><ellipse cx="750" cy="390" rx="14" ry="9" fill="#6F7A55"/><ellipse cx="714" cy="380" rx="9" ry="4" fill="#B3BA9A"/><ellipse cx="738" cy="398" rx="8" ry="3.5" fill="#B3BA9A"/><circle cx="728" cy="396" r="1.8" fill="#3B3A2E"/><circle cx="706" cy="410" r="1.8" fill="#3B3A2E"/></g>
+    <g class="grow"><rect x="770" y="428" width="18" height="42" fill="#F6F3EE" stroke="#CFC6B8"/><rect x="767" y="422" width="24" height="7" fill="#A94B2A"/><path d="M690 470l2-7 2 7M700 470l1-5 2 5M756 470l2-6 2 6" stroke="#7F8A5C" stroke-width="1.6" fill="none"/></g>
+  </g>
+  <g id="int-new">${interior(PAL_NEW, ITEMS_NEW)}</g>
+  <path id="poche" d="${SHAPES.poche}" fill-rule="evenodd" fill="url(#p-hatch)" stroke="#5A5048" stroke-width="1"/>
+  <g id="roof" class="only-casa">
+    <g id="roofIn"><polygon points="${P(chev(11,24))}" fill="url(#p-insul)"/><polygon points="${P(chev(7,11))}" fill="#7A5A40"/></g>
+    <polygon id="roofBody" points="${P(chev(0,7))}" fill="#A94B2A" stroke="#8A3A1F" stroke-width=".8"/>
+    ${roofTiles()}
+  </g>
+  <g id="xr">
+    <path class="p-drain" pathLength="1" d="M566 466V478H150V508H24M534 456V478M440 430V478"/>
+    <path class="p-cold" pathLength="1" d="M24 497H344V438H440V424M440 438H482V446H534V438M482 446H572V372"/>
+    <path class="p-hot" pathLength="1" d="M465 378V442H572M465 442H446V424"/>
+    <path class="p-elec" pathLength="1" d="M182 382V337H582M222 337V346M413 337V346M537 337V346M178 337V311H582M290 311V214M495 311V222M200 337V452M318 337V452M424 337V420M512 337V428"/>
+    <rect x="456" y="342" width="18" height="36" rx="8" fill="#F8F6F1" stroke="#A94B2A" stroke-width="2"/>
+    <g fill="#B8892A"><circle cx="222" cy="349" r="3.5"/><circle cx="413" cy="349" r="3.5"/><circle cx="537" cy="349" r="3.5"/><circle cx="290" cy="217" r="3.5"/><circle cx="495" cy="225" r="3.5"/><rect x="197" y="450" width="6" height="6"/><rect x="315" y="450" width="6" height="6"/><rect x="421" y="418" width="6" height="6"/><rect x="509" y="426" width="6" height="6"/></g>
+  </g>
+  <g id="blocks" class="blk">
+    <rect x="132" y="60" width="496" height="258" fill="url(#p-neigh)"/><path d="M132 188H628" stroke="#A8977A" stroke-width="3"/>
+    <text class="blk-lbl t-piso" x="380" y="260" text-anchor="middle">vecinos de arriba</text><text class="blk-lbl t-local" x="380" y="260" text-anchor="middle">viviendas</text>
+    <rect x="606" y="60" width="184" height="410" fill="url(#p-neigh)"/><text class="blk-lbl" x="698" y="372" text-anchor="middle">edificio de al lado</text>
+    <rect x="140" y="472" width="480" height="64" fill="url(#p-neigh)"/><text class="blk-lbl" x="380" y="512" text-anchor="middle">zonas comunes</text>
+  </g>
+  <g id="cotas">${cotas()}</g>
+  <line id="groundLine" x1="24" y1="470" x2="790" y2="470" stroke="#2E2925" stroke-width="2"/>
+  <g id="cotaMain"><path d="M98 450h28l-14 20z" fill="none" stroke="#1C50BF" stroke-width="2"/><path d="M112 450h14l-14 20z" fill="#1C50BF"/><text class="cota-main" x="93" y="466" text-anchor="end">±0,00</text></g>
+  <rect id="spot" x="-400" y="-400" width="1600" height="1400" fill="#E2D2B5" mask="url(#m-spot)"/>
+  <g class="hits">${['jardin','cimientos','cubierta','salon','cocina','bano','dormitorios','fachada','suelos','ventanas','instalaciones'].map(hit).join('')}</g>`;
+}
+
+/* ---- fachada (capa que se abre como la puerta de una casa de muñecas) ---- */
+const facWin = (x, y, w, h, reja = true) => {
+  let bars = '';
+  if (reja) { for (let i = 8; i < w; i += 8) bars += `M${x+i} ${y}V${y+h}`; bars += `M${x} ${y+6}H${x+w}M${x} ${y+h-6}H${x+w}`; }
+  return `<g><rect x="${x-7}" y="${y-7}" width="${w+14}" height="${h+14}" fill="#1C50BF"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#5D6B74"/><path d="M${x+4} ${y+h-6}L${R(x+w*.45)} ${y+6}" stroke="#7D8A93" stroke-width="3"/>${reja ? `<path d="${bars}" stroke="#2E2925" stroke-width="1.6"/>` : `<path d="M${x+w/2} ${y}V${y+h}" stroke="#F8F6F1" stroke-width="2"/>`}<rect x="${x-10}" y="${y+h+7}" width="${w+20}" height="4" fill="#BDB3A6"/></g>`;
+};
+const aluWin = (x, y, w, h) => `<rect x="${x}" y="${y-8}" width="${w}" height="8" fill="#BDB3A6"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#D6D1C9"/><rect x="${x+4}" y="${y+4}" width="${w-8}" height="${h-8}" fill="#5D6B74"/><path d="M${x+w/2} ${y+4}V${y+h-4}" stroke="#D6D1C9" stroke-width="3"/><rect x="${x-4}" y="${y+h}" width="${w+8}" height="4" fill="#BDB3A6"/>`;
+
+function facadeSVG() {
+  const rows = [], strips = [];
+  for (let i = 0; i < 26; i++) rows.push(`<rect class="brow" x="160" y="${470 - 14 * (i + 1)}" width="440" height="14.6" fill="url(#p-brick)"/>`);
+  for (let i = 0; i < 10; i++) strips.push(`<rect class="calS" data-i="${i}" x="160" y="${R(470 - 35.5 * (i + 1))}" width="440" height="36.5" fill="#F8F6F1"/>`);
+  let valance = 'M166 384'; for (let x = 166; x < 594; x += 12) valance += 'q6 7 12 0';
+  let rail = ''; for (let x = 354; x < 414; x += 8) rail += `M${x} 290v26`;
+  let rail2 = ''; for (let x = 346; x < 422; x += 8) rail2 += `M${x} 424v38`;
+  return `<defs>
+    <clipPath id="cp-fa"><polygon points="${P(FA)}"/></clipPath>
+    <pattern id="p-brick" width="26" height="14" patternUnits="userSpaceOnUse"><rect width="26" height="14" fill="#D8C4A7"/><rect x="1" y="1" width="24" height="5.4" fill="#B4603D"/><rect x="-12" y="8" width="24" height="5.4" fill="#A9573A"/><rect x="14" y="8" width="24" height="5.4" fill="#A9573A"/></pattern>
+    <pattern id="p-toldo" width="24" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#A94B2A"/><rect x="12" width="12" height="10" fill="#F6F3EE"/></pattern></defs>
+  <g class="fa-casa">
+    <g clip-path="url(#cp-fa)">${rows.join('')}</g>
+    <polygon id="calSolid" points="${P(FA)}" fill="#F8F6F1"/>
+    <g clip-path="url(#cp-fa)">${strips.join('')}</g>
+    <g class="fa-det">
+      <g><polygon points="160,241 380,115 600,241 600,250 380,124 160,250" fill="#2E2925" opacity=".1"/><rect x="160" y="448" width="440" height="22" fill="#8A8177"/><path d="M160 448h440" stroke="#6E665D" stroke-width="1.5"/></g>
+      ${facWin(222,368,48,52)}${facWin(490,368,48,52)}
+      <g><rect x="346" y="374" width="68" height="96" fill="#1C50BF"/><rect x="354" y="382" width="52" height="88" fill="#6E3B26"/><path d="M380 382v88" stroke="#4F2A1B" stroke-width="2"/><g fill="none" stroke="#4F2A1B" stroke-width="1.5"><rect x="359" y="390" width="16" height="30"/><rect x="385" y="390" width="16" height="30"/><rect x="359" y="428" width="16" height="34"/><rect x="385" y="428" width="16" height="34"/></g><circle cx="374" cy="424" r="2.4" fill="#C89B3C"/><circle cx="386" cy="424" r="2.4" fill="#C89B3C"/></g>
+      <g><rect x="422" y="392" width="18" height="18" fill="#FBFAF7" stroke="#1C50BF" stroke-width="2"/><text x="431" y="405.5" text-anchor="middle" font-family="Anybody, Arial Narrow, sans-serif" font-weight="800" font-size="10" fill="#1C50BF">11</text></g>
+      <g><rect x="352" y="252" width="56" height="66" fill="#1C50BF"/><rect x="360" y="260" width="40" height="58" fill="#5D6B74"/><path d="M380 260v58" stroke="#F8F6F1" stroke-width="2"/><rect x="342" y="316" width="76" height="6" fill="#8A8177"/><path d="M366 316l-2-9h12l-2 9z" fill="#A94B2A"/><circle cx="368" cy="304" r="2.6" fill="#B5462A"/><circle cx="373" cy="301" r="2.6" fill="#C4563A"/><circle cx="371" cy="298" r="2" fill="#7F8A5C"/><path d="M346 290h68v26h-68z" fill="none" stroke="#2E2925" stroke-width="2"/><path d="${rail}" stroke="#2E2925" stroke-width="1.2"/></g>
+      ${facWin(232,270,36,36,false)}${facWin(492,270,36,36,false)}
+      <g><circle cx="380" cy="186" r="13" fill="#5D6B74" stroke="#1C50BF" stroke-width="6"/></g>
+    </g>
+    <g class="fa-hits"><polygon points="${P(FA)}" data-z="fachada"/><rect x="215" y="361" width="62" height="66" data-z="ventanas"/><rect x="483" y="361" width="62" height="66" data-z="ventanas"/><rect x="346" y="374" width="68" height="96" data-z="ventanas"/><rect x="342" y="252" width="76" height="70" data-z="ventanas"/><rect x="225" y="263" width="50" height="50" data-z="ventanas"/><rect x="485" y="263" width="50" height="50" data-z="ventanas"/><rect x="364" y="170" width="32" height="32" data-z="ventanas"/></g>
+  </g>
+  <g class="fa-piso">
+    <rect x="160" y="330" width="440" height="140" fill="url(#p-brick)"/><rect x="160" y="318" width="440" height="12" fill="#B8B1A6"/>
+    ${aluWin(198,358,56,58)}${aluWin(506,358,56,58)}
+    <rect x="350" y="352" width="60" height="114" fill="#D6D1C9"/><rect x="355" y="357" width="23" height="104" fill="#5D6B74"/><rect x="382" y="357" width="23" height="104" fill="#5D6B74"/>
+    <rect x="334" y="462" width="92" height="6" fill="#8A8177"/><path d="M338 424h84v38h-84z" fill="none" stroke="#2E2925" stroke-width="2"/><path d="${rail2}" stroke="#2E2925" stroke-width="1.2"/>
+    <g class="fa-hits"><rect x="160" y="318" width="440" height="152" data-z="__open"/><rect x="194" y="346" width="64" height="76" data-z="ventanas"/><rect x="502" y="346" width="64" height="76" data-z="ventanas"/><rect x="334" y="350" width="92" height="120" data-z="ventanas"/></g>
+  </g>
+  <g class="fa-local">
+    <rect x="160" y="318" width="440" height="152" fill="#F8F6F1"/><rect x="160" y="318" width="440" height="12" fill="#B8B1A6"/>
+    <rect x="182" y="334" width="396" height="26" fill="#1C50BF"/><text x="380" y="354" text-anchor="middle" font-family="Caveat, cursive" font-size="22" font-weight="700" fill="#F8F6F1">tu negocio</text>
+    <path d="M176 362h408l10 22H166z" fill="url(#p-toldo)"/><path d="${valance}V384z" fill="#A94B2A"/>
+    <rect x="182" y="392" width="396" height="74" fill="#3B342F"/><rect x="186" y="396" width="150" height="66" fill="#5D6B74"/><rect x="424" y="396" width="150" height="66" fill="#5D6B74"/><rect x="340" y="396" width="80" height="70" fill="#6E7C85"/><path d="M380 396v70" stroke="#3B342F" stroke-width="3"/><path d="M372 418v20M388 418v20" stroke="#C89B3C" stroke-width="2.5"/><path d="M196 456l34-52M214 456l20-30M434 456l34-52" stroke="#7D8A93" stroke-width="3"/>
+    <rect x="160" y="466" width="440" height="4" fill="#8A8177"/>
+    <g class="fa-hits"><rect x="160" y="318" width="440" height="152" data-z="fachada"/></g>
+  </g>`;
+}
+
+function fxSVG() {
+  const mks = ORDER.map((z, i) => {
+    const d = ZONES[z], [x, y] = d.mk, [dx, dy, an = 'start'] = d.lb;
+    const inner = !['cubierta','fachada','jardin','cimientos'].includes(z);
+    return `<g class="mk${inner ? ' in' : ''}" data-z="${z}" transform="translate(${x} ${y})" style="transition-delay:${i * 50}ms"><path class="mk-t" d="M-7.5 -14H7.5L0 0Z"/><text class="mk-l" x="${dx}" y="${dy}" text-anchor="${an}">${d.short}</text></g>`;
+  }).join('');
+  return `<use id="hovLine" class="hov" href="#z-salon"/><use id="selLine" class="sel" href="#z-salon"/><g id="ticks"></g><g id="mks">${mks}</g><g id="parts"></g>`;
+}
+
+/* ================= estado e interacción ================= */
+const state = { mode:'casa', sel:null, closed:true, building:true, obra:new Map(), baHinted:false };
+const stage = $('#stage'), house = $('#house'), facade = $('#facade'), fx = $('#fx');
+house.innerHTML = houseSVG();
+facade.innerHTML = facadeSVG();
+fx.innerHTML = fxSVG();
+const panel = $('#panel'), panelBody = $('#panelBody'), chipsEl = $('#chips'), hint = $('#hint'), facadeBtn = $('#facadeBtn');
+const spot = $('#spot'), spotCut = $('#spotCut'), selLine = $('#selLine'), hovLine = $('#hovLine');
+
+const zd = z => { const b = ZONES[z], o = b[state.mode]; return o ? { ...b, ...o } : b; };
+const avail = () => ORDER.filter(z => ZONES[z].in.split(' ').includes(state.mode));
+const isAvail = z => avail().includes(z);
+const countZone = z => [...state.obra.values()].filter(i => i.z === z).length;
+
+/* ---- cámara: anima el viewBox de las tres capas ---- */
+const BASE = { x:0, y:86, w:800, h:490 };
+let cam = { ...BASE }, camRAF = 0;
+function applyCam() {
+  const vb = `${R(cam.x)} ${R(cam.y)} ${R(cam.w)} ${R(cam.h)}`;
+  house.setAttribute('viewBox', vb); facade.setAttribute('viewBox', vb); fx.setAttribute('viewBox', vb);
+  facade.style.transformOrigin = `${R((160 - cam.x) / cam.w * 100)}% 50%`;
+}
+function camTo(box) {
+  let t = { ...BASE };
+  if (box) {
+    const AR = BASE.w / BASE.h, pad = 26, minW = mqDesk.matches ? 470 : 340;
+    let w = Math.min(800, Math.max(box[2] + pad * 2, (box[3] + pad * 2) * AR, minW)), h = w / AR;
+    t = { x: clamp(box[0] + box[2] / 2 - w / 2, 0, 800 - w), y: clamp(box[1] + box[3] / 2 - h / 2, BASE.y, BASE.y + BASE.h - h), w, h };
+  }
+  cancelAnimationFrame(camRAF);
+  if (reduced) { cam = t; applyCam(); return; }
+  const from = { ...cam }, t0 = performance.now(), dur = 720;
+  const step = now => {
+    const k = Math.min(1, (now - t0) / dur), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+    for (const key in t) cam[key] = from[key] + (t[key] - from[key]) * e;
+    applyCam();
+    if (k < 1) camRAF = requestAnimationFrame(step);
+  };
+  camRAF = requestAnimationFrame(step);
+}
+
+/* ---- fachada ---- */
+function setClosed(v) {
+  state.closed = v;
+  stage.classList.toggle('closed', v);
+  facade.classList.toggle('open', !v);
+  facadeBtn.textContent = v ? 'Ver por dentro' : 'Ver la fachada';
+}
+
+/* ---- selección de zona ---- */
+function select(z) {
+  if (!isAvail(z)) return;
+  const first = !state.sel;
+  state.sel = z;
+  hint.classList.remove('show');
+  setClosed(z === 'fachada');
+  stage.classList.toggle('xray', z === 'instalaciones');
+  const shp = shapeFor(z);
+  if (z === 'instalaciones') { spot.classList.remove('on'); selLine.classList.remove('on'); }
+  else {
+    spotCut.setAttribute('href', '#z-' + shp); spot.classList.add('on');
+    snapLine(shp);
+  }
+  setHover(null);
+  camTo(zd(z).box);
+  renderPanel();
+  renderChips();
+  updateMarkers();
+  openSheet(first);
+  burst(shp);
+}
+function deselect() {
+  state.sel = null;
+  spot.classList.remove('on'); selLine.classList.remove('on');
+  stage.classList.remove('xray');
+  if (state.closed) setClosed(false);
+  camTo(null);
+  closeSheet();
+  renderPanel(); renderChips(); updateMarkers();
+}
+function snapLine(shp) {
+  selLine.setAttribute('href', '#z-' + shp);
+  selLine.classList.add('on');
+  const path = $('#z-' + shp);
+  let len = 0; try { len = path.getTotalLength(); } catch (e) {}
+  if (!len || reduced) { selLine.style.strokeDasharray = ''; return; }
+  selLine.getAnimations().forEach(a => a.cancel());
+  selLine.animate([{ strokeDasharray:`${len} ${len}`, strokeDashoffset:len, strokeWidth:6 }, { strokeDasharray:`${len} ${len}`, strokeDashoffset:0, strokeWidth:3 }], { duration:520, easing:'cubic-bezier(.6,0,.2,1)' });
+}
+function burst(shp) {
+  if (reduced) return;
+  const path = $('#z-' + shp), parts = $('#parts');
+  let len = 0; try { len = path.getTotalLength(); } catch (e) { return; }
+  if (!len) return;
+  for (let i = 0; i < 22; i++) {
+    const p = path.getPointAtLength(len * (i + Math.random()) / 22);
+    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    c.setAttribute('cx', R(p.x)); c.setAttribute('cy', R(p.y)); c.setAttribute('r', R(1 + Math.random() * 2.2));
+    c.setAttribute('fill', '#1C50BF');
+    parts.appendChild(c);
+    const dx = (Math.random() - .5) * 26, dy = -6 - Math.random() * 20;
+    c.animate([{ transform:'translate(0,0)', opacity:.85 }, { transform:`translate(${dx}px,${dy}px)`, opacity:0 }], { duration:600 + Math.random() * 400, easing:'cubic-bezier(.2,.7,.3,1)', delay:180 + Math.random() * 200, fill:'both' }).onfinish = () => c.remove();
+  }
+}
+function setHover(z) {
+  $$('.mk.hov', fx).forEach(m => m.classList.remove('hov'));
+  if (!z || z === '__open' || z === state.sel || !isAvail(z) || state.building) { hovLine.classList.remove('on'); return; }
+  hovLine.setAttribute('href', '#z-' + shapeFor(z));
+  hovLine.classList.add('on');
+  const m = $(`.mk[data-z="${z}"]`, fx); if (m) m.classList.add('hov');
+}
+
+/* ---- chips, marcadores y marcas de lápiz ---- */
+function renderChips() {
+  chipsEl.innerHTML = avail().map(z => `<button type="button" class="chip" data-z="${z}" aria-pressed="${state.sel === z}">${zd(z).t}<span class="n">${countZone(z) || ''}</span></button>`).join('');
+}
+function updateMarkers() {
+  $$('.mk', fx).forEach(m => { const z = m.dataset.z; m.classList.toggle('off', !isAvail(z) || z === state.sel); });
+  $('#ticks').innerHTML = avail().filter(countZone).map(z => {
+    const [x, y] = ZONES[z].mk, inner = !['cubierta','fachada','jardin','cimientos'].includes(z);
+    return `<g class="tk${inner ? ' in' : ''}" transform="translate(${x - 20} ${y - 4})"><path class="tk" d="M-5 -2l3.5 4.5 8-11"/></g>`;
+  }).join('');
+}
+function updateCounts() {
+  const n = state.obra.size;
+  $$('.cnt').forEach(c => c.textContent = n || '');
+  renderChips(); updateMarkers();
+}
+
+/* ---- panel ---- */
+function renderPanel() {
+  const z = state.sel;
+  if (!z) {
+    const n = state.obra.size, zs = new Set([...state.obra.values()].map(i => i.z)).size;
+    panelBody.innerHTML = `<h2 class="pi-t">Así funciona</h2>
+      <ol class="pi-steps"><li>Toca una parte de la casa.</li><li>Marca lo que quieres hacer en esa zona.</li><li>Envíanos tu lista y te llamamos para ir a verla.</li></ol>
+      <p class="pi-mode">${MODES[state.mode].blurb}</p>
+      ${n ? `<div class="pi-obra"><p>Llevas ${n} ${n === 1 ? 'trabajo marcado' : 'trabajos marcados'} en ${zs} ${zs === 1 ? 'zona' : 'zonas'}.</p><button type="button" class="btn" data-open-obra>Revisar y pedir presupuesto</button></div>`
+          : `<p class="pi-empty">Todavía no has marcado nada. Si lo prefieres, llámanos al <a href="tel:+34607754293">607 754 293</a>.</p>`}`;
+    return;
+  }
+  const d = zd(z), list = avail(), i = list.indexOf(z);
+  const prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];
+  const showBA = d.ba && !(state.mode === 'local' && (z === 'salon' || z === 'cocina'));
+  const legend = z === 'instalaciones' ? `<ul class="legend"><li><i style="border-color:#1C50BF"></i>Agua fría</li><li><i style="border-color:#A94B2A"></i>Agua caliente</li><li><i style="border-color:#B8892A"></i>Electricidad</li><li><i style="border-color:#6E665D"></i>Desagües</li></ul>` : '';
+  const ba = showBA ? `<div class="ba" id="ba"><svg viewBox="${d.ba.join(' ')}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><clipPath id="baClip"><rect id="baRect" x="${d.ba[0]}" y="${d.ba[1]}" width="${d.ba[2]}" height="${d.ba[3]}"/></clipPath></defs><use href="#int-old"/><g clip-path="url(#baClip)"><use href="#int-new"/></g></svg>
+      <div class="ba-line" id="baLine"><span class="ba-knob" id="baKnob" role="slider" tabindex="0" aria-label="Comparar antes y después" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5 2 10l5 5M13 5l5 5-5 5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      <span class="ba-tag ba-a">antes</span><span class="ba-tag ba-d">después</span></div><p class="ba-cap">Arrastra para comparar cómo suele estar y cómo puede quedar.</p>` : '';
+  const svcs = d.s.map(s => { const k = z + '::' + s; return `<label class="svc-item"><input type="checkbox" data-k="${k}" data-s="${s}" ${state.obra.has(k) ? 'checked' : ''}><span class="box"><svg viewBox="0 0 30 30"><path d="M4 16l7 8L27 3"/></svg></span><span class="txt">${s}</span></label>`; }).join('');
+  const c = countZone(z);
+  panelBody.innerHTML = `<div class="pz-top"><h2 class="pz-title" tabindex="-1">${d.t}</h2><button type="button" class="pz-close" data-close>${mqDesk.matches ? 'Volver' : 'Cerrar'}</button></div>
+    <p class="pz-note">${d.n}</p><p class="pz-desc">${d.d}</p>${legend}${ba}
+    <fieldset class="svc"><legend>¿Qué necesitas?</legend><p class="svc-hint">Marca lo que quieras incluir en el presupuesto.</p>${svcs}</fieldset>
+    <div class="pz-foot"><p id="pzCount">${c ? `${c} marcado${c > 1 ? 's' : ''} en esta zona` : 'Nada marcado aquí todavía'}</p><button type="button" class="btn" data-open-obra>Ver mi obra <span class="cnt">${state.obra.size || ''}</span></button></div>
+    <div class="pz-nav"><button type="button" data-go="${prev}"><small>Zona anterior</small>${zd(prev).t}</button><button type="button" data-go="${next}"><small>Zona siguiente</small>${zd(next).t}</button></div>`;
+  panel.scrollTop = 0;
+  if (showBA) initBA();
+}
+panelBody.addEventListener('change', e => {
+  const cb = e.target.closest('input[type=checkbox][data-k]'); if (!cb) return;
+  const z = state.sel;
+  if (cb.checked) state.obra.set(cb.dataset.k, { z, s: cb.dataset.s }); else state.obra.delete(cb.dataset.k);
+  const c = countZone(z), pc = $('#pzCount');
+  if (pc) pc.textContent = c ? `${c} marcado${c > 1 ? 's' : ''} en esta zona` : 'Nada marcado aquí todavía';
+  updateCounts();
+});
+panelBody.addEventListener('click', e => {
+  if (e.target.closest('[data-close]')) { deselect(); return; }
+  const go = e.target.closest('[data-go]'); if (go) select(go.dataset.go);
+});
+
+/* ---- antes / después ---- */
+function initBA() {
+  const root = $('#ba'), rect = $('#baRect'), line = $('#baLine'), knob = $('#baKnob'), [vx, , vw] = zd(state.sel).ba;
+  let v = 50, drag = false;
+  const set = val => { v = clamp(val, 0, 100); const x = vx + vw * v / 100; rect.setAttribute('x', R(x)); rect.setAttribute('width', R(vx + vw - x)); line.style.left = v + '%'; knob.setAttribute('aria-valuenow', Math.round(v)); };
+  const move = e => { const r = root.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); };
+  root.addEventListener('pointerdown', e => { drag = true; root.setPointerCapture(e.pointerId); move(e); });
+  root.addEventListener('pointermove', e => { if (drag) move(e); });
+  ['pointerup','pointercancel'].forEach(t => root.addEventListener(t, () => drag = false));
+  knob.addEventListener('keydown', e => {
+    const m = { ArrowLeft:-5, ArrowRight:5, Home:-100, End:100 }[e.key];
+    if (m !== undefined) { e.preventDefault(); set(v + m); }
+  });
+  set(50);
+  if (!state.baHinted && !reduced) {
+    state.baHinted = true;
+    const t0 = performance.now();
+    const wig = now => { if (drag) return; const k = (now - t0) / 1100; if (k >= 1) { set(50); return; } set(50 + Math.sin(k * Math.PI * 2) * 22 * (1 - k)); requestAnimationFrame(wig); };
+    setTimeout(() => requestAnimationFrame(wig), 450);
+  }
+}
+
+/* ---- hoja inferior en móvil ---- */
+const headerH = () => $('.top').offsetHeight;
+function openSheet(first) {
+  if (mqDesk.matches) return;
+  const sr = stage.getBoundingClientRect();
+  const sh = sr.height, avail_ = innerHeight - headerH() - sh - 14;
+  panel.style.setProperty('--sheet-max', Math.round(clamp(avail_, innerHeight * .42, innerHeight * .72)) + 'px');
+  const top = sr.top + scrollY - headerH() - 6;
+  if (first || Math.abs(sr.top - headerH() - 6) > 40) scrollTo({ top, behavior: reduced ? 'auto' : 'smooth' });
+  panel.classList.add('open');
+}
+function closeSheet() { panel.classList.remove('open'); panel.style.transform = ''; }
+(() => { // arrastrar hacia abajo para cerrar
+  const grab = $('#grab'); let y0 = null, dy = 0;
+  grab.addEventListener('click', () => { if (Math.abs(dy) < 4) deselect(); });
+  grab.addEventListener('pointerdown', e => { y0 = e.clientY; dy = 0; grab.setPointerCapture(e.pointerId); panel.style.transition = 'none'; });
+  grab.addEventListener('pointermove', e => { if (y0 === null) return; dy = Math.max(0, e.clientY - y0); panel.style.transform = `translateY(${dy}px)`; });
+  const end = () => { if (y0 === null) return; y0 = null; panel.style.transition = ''; panel.style.transform = ''; if (dy > 70) deselect(); };
+  grab.addEventListener('pointerup', end); grab.addEventListener('pointercancel', end);
+})();
+
+/* ---- eventos del dibujo ---- */
+stage.addEventListener('click', e => {
+  if (state.building) { finishBuild(); return; }
+  if (e.target.closest('#facadeBtn')) {
+    if (state.closed) { if (state.sel === 'fachada') deselect(); else setClosed(false); }
+    else if (isAvail('fachada')) select('fachada');
+    else { deselect(); setClosed(true); camTo(null); }
+    return;
+  }
+  const h = e.target.closest('[data-z]'); if (!h) return;
+  const z = h.dataset.z;
+  if (z === '__open') { setClosed(false); return; }
+  if (z === state.sel && !mqDesk.matches) { openSheet(false); return; }
+  select(z);
+});
+stage.addEventListener('pointerover', e => { if (e.pointerType !== 'mouse') return; const h = e.target.closest('[data-z]'); setHover(h ? h.dataset.z : null); });
+stage.addEventListener('pointerleave', () => setHover(null));
+chipsEl.addEventListener('click', e => { const c = e.target.closest('[data-z]'); if (!c) return; if (state.building) finishBuild(); select(c.dataset.z); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && state.sel && !$('#obraDlg').open) deselect(); });
+
+/* ---- tipo de reforma ---- */
+$$('.mode').forEach(b => b.addEventListener('click', () => {
+  const m = b.dataset.mode; if (m === state.mode) return;
+  if (state.building) finishBuild();
+  state.mode = m; stage.dataset.mode = m;
+  $$('.mode').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (m !== 'casa' && !reduced) $('#blocks').animate([{ transform:'translateY(-46px)', opacity:0 }, { transform:'translateY(4px)', opacity:1, offset:.75 }, { transform:'none', opacity:1 }], { duration:600, easing:'cubic-bezier(.3,.7,.3,1)' });
+  if (state.sel && !isAvail(state.sel)) deselect();
+  else if (state.sel) select(state.sel);
+  else { renderPanel(); renderChips(); updateMarkers(); }
+  if (state.sel === 'fachada') setClosed(true);
+}));
+
+/* ---- presupuesto ---- */
+const dlg = $('#obraDlg'), form = $('#obraForm'), errEl = $('#formErr'), sentEl = $('#sent');
+function renderObra() {
+  $('#obraMode').textContent = `Reforma de ${MODES[state.mode].txt}`;
+  const groups = {};
+  state.obra.forEach((v, k) => (groups[v.z] = groups[v.z] || []).push([k, v.s]));
+  $('#obraList').innerHTML = Object.entries(groups).sort((a, b) => ORDER.indexOf(a[0]) - ORDER.indexOf(b[0])).map(([z, it]) =>
+    `<li><b>${zd(z).t}</b><ul>${it.map(([k, s]) => `<li><span>${s}</span><button type="button" class="rm" data-rm="${k}">Quitar</button></li>`).join('')}</ul></li>`).join('');
+  $('#obraEmpty').hidden = state.obra.size > 0;
+  $('#obraList').hidden = state.obra.size === 0;
+}
+document.addEventListener('click', e => {
+  if (!e.target.closest('[data-open-obra]')) return;
+  renderObra(); errEl.textContent = ''; sentEl.hidden = true;
+  dlg.showModal();
+});
+$('#obraList').addEventListener('click', e => {
+  const b = e.target.closest('[data-rm]'); if (!b) return;
+  state.obra.delete(b.dataset.rm); renderObra(); updateCounts();
+  if (state.sel) renderPanel(); else renderPanel();
+});
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+function compose() {
+  const f = new FormData(form), nombre = (f.get('nombre') || '').trim(), tel = (f.get('tel') || '').trim(), donde = (f.get('donde') || '').trim(), msg = (f.get('msg') || '').trim();
+  if (tel.replace(/\D/g, '').length < 9) { errEl.textContent = 'Escribe tu teléfono (9 cifras) para que podamos llamarte.'; form.tel.focus(); return null; }
+  if (!state.obra.size && !msg) { errEl.textContent = 'Marca algún trabajo en la casa o cuéntanos en el recuadro qué quieres hacer.'; form.msg.focus(); return null; }
+  errEl.textContent = '';
+  const L = [`Hola${nombre ? ', soy ' + nombre : ''}. Quiero presupuesto para reformar ${MODES[state.mode].txt}${donde ? ' en ' + donde : ''}.`];
+  if (state.obra.size) {
+    L.push('', 'Lo que necesito:');
+    const g = {}; state.obra.forEach(v => (g[v.z] = g[v.z] || []).push(v.s));
+    ORDER.filter(z => g[z]).forEach(z => L.push(`- ${zd(z).t}: ${g[z].join(', ')}`));
+  }
+  if (msg) L.push('', msg);
+  L.push('', `Mi teléfono: ${tel}`);
+  return L.join('\n');
+}
+$('#sendWa').addEventListener('click', () => {
+  const t = compose(); if (!t) return;
+  window.open('https://wa.me/34607754293?text=' + encodeURIComponent(t), '_blank', 'noopener');
+  sentEl.textContent = 'Se ha abierto WhatsApp con tu obra. Solo te queda pulsar enviar allí.'; sentEl.hidden = false;
+});
+$('#sendMail').addEventListener('click', () => {
+  const t = compose(); if (!t) return;
+  location.href = 'mailto:cotaceromultiservicios@gmail.com?subject=' + encodeURIComponent('Presupuesto de reforma') + '&body=' + encodeURIComponent(t);
+  sentEl.textContent = 'Se ha abierto tu correo con la obra. Solo te queda pulsar enviar.'; sentEl.hidden = false;
+});
+
+/* ---- la casa se construye al cargar ---- */
+let openTimer = 0;
+function setReady() {
+  state.building = false;
+  stage.classList.add('ready');
+  updateMarkers();
+  if (!state.sel) hint.classList.add('show');
+}
+function finishBuild() {
+  if (!state.building) return;
+  stage.getAnimations({ subtree:true }).forEach(a => { try { a.finish(); } catch (e) {} });
+  clearTimeout(openTimer);
+  setClosed(false); setReady();
+}
+function build() {
+  renderChips(); renderPanel(); applyCam();
+  if (reduced) { setClosed(false); setReady(); return; }
+  const A = (el, kf, o) => el && el.animate(kf, { fill:'backwards', easing:'cubic-bezier(.2,.7,.2,1)', ...o });
+  const fadeUp = (dy = 8) => [{ opacity:0, transform:`translateY(${dy}px)` }, { opacity:1, transform:'none' }];
+  const gl = $('#groundLine');
+  A(gl, [{ strokeDasharray:'766 766', strokeDashoffset:766 }, { strokeDasharray:'766 766', strokeDashoffset:0 }], { duration:700, delay:150, easing:'cubic-bezier(.6,0,.3,1)' });
+  A($('#earth'), [{ opacity:0 }, { opacity:1 }], { duration:500, delay:250 });
+  A($('#cotaMain'), fadeUp(-10), { duration:380, delay:700 });
+  $$('#found > *').forEach((el, i) => A(el, fadeUp(8), { duration:320, delay:820 + i * 70 }));
+  const rows = $$('.brow'), tB = 1250, tBe = tB + rows.length * 30 + 220;
+  rows.forEach((r, i) => A(r, fadeUp(-12), { duration:220, delay:tB + i * 30 }));
+  ['#int-new','#poche','#roofIn','#cotas'].forEach(s => A($(s), [{ opacity:0 }, { opacity:0 }], { duration:tBe }));
+  const strips = $$('.calS'), tC = tBe + 60;
+  strips.forEach((s, i) => { s.style.transformBox = 'fill-box'; s.style.transformOrigin = i % 2 ? '100% 50%' : '0% 50%'; A(s, [{ transform:'scaleX(0)' }, { transform:'scaleX(1)' }], { duration:260, delay:tC + i * 60, easing:'cubic-bezier(.6,0,.3,1)' }); });
+  const tCe = tC + strips.length * 60 + 260;
+  A($('#calSolid'), [{ opacity:0 }, { opacity:0 }], { duration:tCe });
+  $$('.fa-casa .fa-det > g').forEach((g, i) => { g.style.transformBox = 'fill-box'; g.style.transformOrigin = '50% 50%'; A(g, [{ opacity:0, transform:'scale(.7)' }, { opacity:1, transform:'none' }], { duration:320, delay:tCe - 120 + i * 70, easing:'cubic-bezier(.3,1.4,.5,1)' }); });
+  const tR = tBe + 180;
+  A($('#roofBody'), [{ opacity:0 }, { opacity:1 }], { duration:260, delay:tR });
+  $$('.tile').forEach(t => A(t, [{ opacity:0, transform:'translateY(-34px)' }, { opacity:1, transform:'translateY(2px)', offset:.8 }, { opacity:1, transform:'none' }], { duration:380, delay:tR + (+t.dataset.i) * 30, easing:'cubic-bezier(.4,0,.6,1)' }));
+  const tG = tCe + 250;
+  $$('#garden .grow').forEach((g, i) => { g.style.transformBox = 'fill-box'; g.style.transformOrigin = '50% 100%'; A(g, [{ opacity:0, transform:'scale(.2)' }, { opacity:1, transform:'none' }], { duration:520, delay:tG + i * 90, easing:'cubic-bezier(.3,1.3,.5,1)' }); });
+  const tEnd = tG + 760;
+  openTimer = setTimeout(() => { setClosed(false); setTimeout(setReady, 700); }, tEnd);
+}
+
+/* ---- plomada que baja con el scroll ---- */
+const plomo = $('#plomo'), pLine = $('#plomoLine'), pBob = $('#plomoBob'), pasos = $$('.paso');
+let ticking = false;
+function plumb() {
+  ticking = false;
+  const r = plomo.getBoundingClientRect(), total = r.height - 34;
+  const h = clamp(innerHeight * .62 - r.top, 0, total);
+  pLine.style.height = h + 'px';
+  pBob.style.transform = `translateY(${h}px)`;
+  const tip = r.top + h + 30;
+  pasos.forEach(p => p.classList.toggle('on', p.getBoundingClientRect().top + 18 <= tip));
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(plumb); } }, { passive:true });
+addEventListener('resize', () => { plumb(); if (state.sel && !mqDesk.matches) openSheet(false); });
+mqDesk.addEventListener('change', () => { closeSheet(); if (state.sel) { renderPanel(); if (!mqDesk.matches) openSheet(false); } });
+
+build();
+plumb();
+updateCounts();
+})();
+</script>
+</body>
+</html>
